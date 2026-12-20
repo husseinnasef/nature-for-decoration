@@ -5,10 +5,6 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
-  /* ---------- year ---------- */
-  var yr = $('#yr');
-  if (yr) yr.textContent = new Date().getFullYear();
-
   /* ---------- reveal ---------- */
   var rvs = $$('.rv');
   if ('IntersectionObserver' in window && !RM) {
