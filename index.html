@@ -10,12 +10,12 @@
 <meta name="theme-color" content="#082014">
 <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" as="image" href="emblem.webp" fetchpriority="high">
+<link rel="preload" as="image" href="logo-mark.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link id="ss" rel="stylesheet" href="styles.css?v=3">
-<script>(function(){var l=document.getElementById("ss");if(!l||!l.addEventListener)return;l.addEventListener("error",function(){if(l.dataset.r)return;l.dataset.r="1";l.href="styles.css?v=3&r="+Date.now();});})();</script>
+<link id="ss" rel="stylesheet" href="styles.css?v=5">
+<script>(function(){var l=document.getElementById("ss");if(!l||!l.addEventListener)return;l.addEventListener("error",function(){if(l.dataset.r)return;l.dataset.r="1";l.href="styles.css?v=5&r="+Date.now();});})();</script>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
@@ -36,7 +36,7 @@
   "telephone": "+201148460438",
   "url": "https://nature.decor.spottt.com/",
   "image": "https://nature.decor.spottt.com/og.webp",
-  "logo": "https://nature.decor.spottt.com/emblem.webp",
+  "logo": "https://nature.decor.spottt.com/logo-mark.webp",
   "priceRange": "$$",
   "areaServed": {"@type": "City", "name": "الإسكندرية"},
   "address": {"@type": "PostalAddress", "addressLocality": "الإسكندرية", "addressCountry": "EG"},
@@ -63,7 +63,7 @@
 <header class="hdr" id="hdr">
   <div class="hdr__in">
     <a class="brand" href="#top" aria-label="نيتشر للديكور الطبيعي — الرئيسية">
-      <img class="brand__mark" src="emblem.webp" alt="" width="828" height="1146" fetchpriority="high">
+      <img class="brand__mark" src="logo-mark.webp" alt="" width="512" height="512" fetchpriority="high">
       <span class="brand__txt">
         <b data-en="NATURE">نيتشر</b>
         <i data-en="For Natural Decoration">للديكور الطبيعي</i>
@@ -75,6 +75,7 @@
       <a href="#grass" data-en="Artificial grass">نجيل صناعى</a>
       <a href="#work" data-en="Our work">أعمالنا</a>
       <a href="#plants" data-en="Plants">النباتات</a>
+      <a href="#mind" data-en="Why green">ليه أخضر</a>
       <a href="#contact" data-en="Contact">تواصل</a>
     </nav>
     <div class="tools">
@@ -90,7 +91,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2.5c-5.23 0-9.48 4.25-9.48 9.48 0 1.67.44 3.3 1.28 4.74L2.5 21.5l4.9-1.28a9.44 9.44 0 0 0 4.64 1.21h.01c5.23 0 9.48-4.25 9.48-9.48 0-2.53-.99-4.91-2.78-6.7a9.4 9.4 0 0 0-6.7-2.75Zm0 17.33h-.01a7.9 7.9 0 0 1-4.02-1.1l-.29-.17-2.91.76.78-2.84-.19-.3a7.86 7.86 0 0 1-1.21-4.2c0-4.35 3.54-7.89 7.9-7.89 2.11 0 4.09.82 5.58 2.31a7.84 7.84 0 0 1 2.31 5.59c0 4.35-3.54 7.84-7.94 7.84Zm4.33-5.87c-.24-.12-1.4-.69-1.62-.77-.22-.08-.38-.12-.54.12-.16.24-.62.77-.76.93-.14.16-.28.18-.52.06-.24-.12-1-.37-1.91-1.18-.7-.63-1.18-1.4-1.32-1.64-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.4-.57 1.6-1.13.2-.55.2-1.03.14-1.13-.06-.1-.22-.16-.46-.28Z"/></svg>
       <span data-en="WhatsApp">واتساب</span>
     </a>
-    <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="فتح القائمة">
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="فتح القائمة" data-en-aria="Open menu">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -140,7 +141,7 @@
 
     <div class="hero__art">
       <div class="arch rv" data-d="1">
-        <img src="p-grass-swing-sea.webp" alt="بلكونة مطلة على البحر بنجيل صناعى وأرجوحة ونباتات معلّقة — من أعمال نيتشر في الإسكندرية" width="1080" height="1440" fetchpriority="high">
+        <img class="kb" src="p-grass-swing-sea.webp" alt="بلكونة مطلة على البحر بنجيل صناعى وأرجوحة ونباتات معلّقة — من أعمال نيتشر في الإسكندرية" width="1080" height="1440" fetchpriority="high">
       </div>
       <div class="seal rv" data-d="2">
         <svg class="seal__ring" viewBox="0 0 200 200" aria-hidden="true">
@@ -157,7 +158,7 @@
             <path d="M40 50c7 1 10 6 9 12-7 1-11-4-9-12Z"/>
           </g>
         </svg>
-        <img class="seal__img" src="emblem.webp" alt="شعار نيتشر للديكور الطبيعي" width="828" height="1146">
+        <img class="seal__img" src="logo-mark.webp" alt="شعار نيتشر للديكور الطبيعي" width="512" height="512">
       </div>
     </div>
   </div>
@@ -213,7 +214,7 @@
         <div class="idx__pane" id="pane2" role="region">
           <div class="idx__pane-in">
             <p data-en="Small or wide, we fill balconies with planting that survives the sun and the wind, on supports that hold it, with a seat that makes the balcony a place you actually sit in.">بلكونات صغيرة أو واسعة نملؤها زرعًا وطبيعة، بخامات تتحمّل الشمس والهوا، على استندات تمسك النبات، ومقاعد تخلّي البلكونة مكان تقعد فيه فعلًا.</p>
-            <figure class="idx__fig"><img src="p-grass-color.webp" alt="ديكور بلكونة بنجيل صناعى وأصص ملونة على السور" loading="lazy" width="960" height="720"></figure>
+            <figure class="idx__fig"><img class="kb" src="p-grass-color.webp" alt="ديكور بلكونة بنجيل صناعى وأصص ملونة على السور" loading="lazy" width="960" height="720"></figure>
           </div>
         </div>
       </li>
@@ -247,7 +248,7 @@
         <div class="idx__pane" id="pane4" role="region">
           <div class="idx__pane-in">
             <p data-en="Wooden supports and trellises carry the pots on the wall and above your head, and turn a bare wall into a green one without drilling a hundred holes in it.">الاستندات الخشب هي اللي بتحمل الأصص على الحيطة وفوق الراس، وبتخلّي الحيطة الفاضية حيطة خضرا من غير ما تخرّم فيها مية خرم.</p>
-            <figure class="idx__fig"><img src="p-wood-lattice.webp" alt="استند خشب مشبّك بأصص ملونة وكرسي هزاز في بلكونة" loading="lazy" width="1000" height="1250"></figure>
+            <figure class="idx__fig"><img class="kb" src="p-wood-lattice.webp" alt="استند خشب مشبّك بأصص ملونة وكرسي هزاز في بلكونة" loading="lazy" width="1000" height="1250"></figure>
           </div>
         </div>
       </li>
@@ -264,7 +265,7 @@
         <div class="idx__pane" id="pane5" role="region">
           <div class="idx__pane-in">
             <p data-en="Planting and natural details for homes and commercial spaces — the seat, the light, and plants chosen for the light the room actually gets.">زرع داخلي وتفاصيل من وحي الطبيعة للبيت والمساحات التجارية: الجلسة، الإضاءة، والنبات اللي يعيش مع ضوء المكان بدل ما يتعب بعد شهر.</p>
-            <figure class="idx__fig"><img src="interior.webp" alt="جلسة داخلية بإطار خشبي ونباتات معلّقة من أعمال نيتشر" loading="lazy" width="526" height="395"></figure>
+            <figure class="idx__fig"><img class="kb" src="interior.webp" alt="جلسة داخلية بإطار خشبي ونباتات معلّقة من أعمال نيتشر" loading="lazy" width="526" height="395"></figure>
           </div>
         </div>
       </li>
@@ -323,12 +324,10 @@
         <li class="rv" data-d="3"><b data-en="Inside and outside">داخل وخارج</b><span data-en="From a small wall in an apartment to a full commercial façade.">من حيطة صغيرة في شقة لواجهة محل كاملة.</span></li>
       </ul>
     </div>
-    <div class="feat__media">
-      <figure class="feat__fig feat__fig--a rv" data-d="1" data-parallax="8">
-        <img src="p-greenwall.webp" alt="جرين وول منفّذ من البوكس وود مع أصص ملونة ونجيل صناعى" loading="lazy" width="720" height="960">
-      </figure>
-      <figure class="feat__fig feat__fig--b rv" data-d="2" data-parallax="14">
-        <img src="greenwall.webp" alt="حائط أخضر منفّذ داخل مساحة عمل" loading="lazy" width="900" height="1600">
+    <div class="feat__media feat__media--one">
+      <figure class="feat__fig feat__fig--solo rv" data-d="1" data-parallax="10">
+        <img class="kb" src="p-greenwall.webp" alt="جرين وول منفّذ من البوكس وود مع أصص ملونة ونجيل صناعى" loading="lazy" width="720" height="960">
+        <figcaption class="feat__cap" data-en="Green wall, built panel by panel">جرين وول، لوح ورا لوح</figcaption>
       </figure>
     </div>
   </div>
@@ -347,10 +346,10 @@
     </div>
     <div class="feat__media">
       <figure class="feat__fig feat__fig--a rv" data-d="1" data-parallax="8">
-        <img src="p-grass-rail.webp" alt="بلكونة بنجيل صناعى وأصص زهور معلّقة على السور" loading="lazy" width="960" height="720">
+        <img class="kb" src="p-grass-rail.webp" alt="بلكونة بنجيل صناعى وأصص زهور معلّقة على السور" loading="lazy" width="960" height="720">
       </figure>
       <figure class="feat__fig feat__fig--b rv" data-d="2" data-parallax="14">
-        <img src="p-grass-swing.webp" alt="بلكونة بأرضية نجيل صناعى وأرجوحة مغطاة بالنجيل واستندات خشب" loading="lazy" width="960" height="1280">
+        <img class="kb" src="p-grass-swing.webp" alt="بلكونة بأرضية نجيل صناعى وأرجوحة مغطاة بالنجيل واستندات خشب" loading="lazy" width="960" height="1280">
       </figure>
     </div>
   </div>
@@ -370,10 +369,10 @@
     </div>
     <div class="feat__media">
       <figure class="feat__fig feat__fig--a rv" data-d="1" data-parallax="8">
-        <img src="p-wood-trellis.webp" alt="استند خشب رأسي بأحواض خشب ملونة ونباتات" loading="lazy" width="592" height="960">
+        <img class="kb" src="p-wood-trellis.webp" alt="استند خشب رأسي بأحواض خشب ملونة ونباتات" loading="lazy" width="592" height="960">
       </figure>
       <figure class="feat__fig feat__fig--b rv" data-d="2" data-parallax="14">
-        <img src="p-wood-slats.webp" alt="شرائح خشب على حيطة بلكونة شايلة أصص فخار" loading="lazy" width="868" height="1280">
+        <img class="kb" src="p-wood-slats.webp" alt="شرائح خشب على حيطة بلكونة شايلة أصص فخار" loading="lazy" width="868" height="1280">
       </figure>
     </div>
   </div>
@@ -385,7 +384,17 @@
       <p class="eyebrow rv"><i></i><span data-en="How we work">كيف نعمل</span></p>
       <h2 class="shead__t rv" data-en="From the visit <em>to</em> the last leaf">من المعاينة <em>إلى</em> آخر ورقة</h2>
     </header>
-    <ol class="steps" id="steps">
+    <div class="proc__grid">
+      <div class="proc__stick" aria-hidden="true">
+        <figure class="proc__media">
+          <img class="pimg is-on" src="p-grass-color.webp" alt="" loading="lazy" width="960" height="720">
+          <img class="pimg" src="p-wood-slats.webp" alt="" loading="lazy" width="868" height="1280">
+          <img class="pimg" src="p-wood-lattice.webp" alt="" loading="lazy" width="1000" height="1250">
+          <img class="pimg" src="p-grass-swing.webp" alt="" loading="lazy" width="960" height="1280">
+          <figcaption class="proc__cap"><span class="proc__dot"></span><span data-en="How it looks on site">شكل الشغل في المكان</span></figcaption>
+        </figure>
+      </div>
+      <ol class="steps" id="steps">
       <li class="step rv">
         <span class="step__n" data-n="01">01</span>
         <div class="step__body">
@@ -440,67 +449,57 @@
     <div class="gal" id="gal">
       <button class="gal__i gal__i--a rv" data-i="0">
         <img src="p-greenwall.webp" alt="جرين وول منفّذ من البوكس وود مع أصص ملونة" loading="lazy" width="720" height="960">
-        <span class="gal__cap"><b data-en="Green wall">جرين وول</b><i data-en="Boxwood panels">بوكس وود</i></span>
+        <span class="gal__cap"><b data-en="A wall that breathes">حيطة بتتنفّس</b><i data-en="Green wall">جرين وول</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--b rv" data-i="1" data-d="1">
         <img src="p-grass-swing.webp" alt="بلكونة بأرضية نجيل صناعى وأرجوحة مغطاة بالنجيل" loading="lazy" width="960" height="1280">
-        <span class="gal__cap"><b data-en="Grass and a swing">نجيل وأرجوحة</b><i data-en="Balcony">بلكونة</i></span>
+        <span class="gal__cap"><b data-en="A cup and some quiet">فنجان وشويّة هدوء</b><i data-en="Balcony">بلكونة</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--c rv" data-i="2" data-d="2">
         <img src="p-grass-color.webp" alt="بلكونة بنجيل صناعى وأصص ملونة على السور" loading="lazy" width="960" height="720">
-        <span class="gal__cap"><b data-en="Colour and grass">لون ونجيل</b><i data-en="Balcony">بلكونة</i></span>
+        <span class="gal__cap"><b data-en="Colour that laughs">لون بيضحك</b><i data-en="Balcony">بلكونة</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--d rv" data-i="3">
         <img src="p-wood-lattice.webp" alt="استند خشب مشبّك بأصص ملونة وكرسي هزاز" loading="lazy" width="1000" height="1250">
-        <span class="gal__cap"><b data-en="Trellis and pots">شبك وأصص</b><i data-en="Wooden supports">استندات خشب</i></span>
+        <span class="gal__cap"><b data-en="Everything in its place">كل حاجة في مكانها</b><i data-en="Wooden supports">استندات خشب</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--e rv" data-i="4" data-d="1">
         <img src="p-wood-slats.webp" alt="شرائح خشب على حيطة بلكونة شايلة أصص فخار" loading="lazy" width="868" height="1280">
-        <span class="gal__cap"><b data-en="Wall slats">شرائح خشب</b><i data-en="Balcony wall">حيطة بلكونة</i></span>
+        <span class="gal__cap"><b data-en="Sun on the wall">شمس على الحيطة</b><i data-en="Wooden supports">استندات خشب</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--f rv" data-i="5" data-d="2">
         <img src="p-grass-sea.webp" alt="بلكونة مطلة على البحر بنجيل صناعى وأصص زهور" loading="lazy" width="1080" height="1346">
-        <span class="gal__cap"><b data-en="Sea view">بحر</b><i data-en="Alexandria">الإسكندرية</i></span>
+        <span class="gal__cap"><b data-en="The sea from the balcony">البحر من الشرفة</b><i data-en="Alexandria">الإسكندرية</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--g rv" data-i="6">
         <img src="p-wood-trellis.webp" alt="استند خشب رأسي بأحواض خشب ملونة ونباتات" loading="lazy" width="592" height="960">
-        <span class="gal__cap"><b data-en="Vertical trellis">استند رأسي</b><i data-en="Wooden supports">استندات خشب</i></span>
+        <span class="gal__cap"><b data-en="A ladder for green">سلّم للأخضر</b><i data-en="Wooden supports">استندات خشب</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--h rv" data-i="7" data-d="1">
         <img src="p-grass-rail.webp" alt="بلكونة بنجيل صناعى وأصص زهور على السور" loading="lazy" width="960" height="720">
-        <span class="gal__cap"><b data-en="Railing planting">زرع على السور</b><i data-en="Balcony">بلكونة</i></span>
+        <span class="gal__cap"><b data-en="A railing that grows">سور مش سور</b><i data-en="Balcony">بلكونة</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--i rv" data-i="8" data-d="2">
         <img src="p-wood-diamond.webp" alt="أحواض خشب بشكل معيّن على الحيطة بنبات البوتس" loading="lazy" width="795" height="1000">
-        <span class="gal__cap"><b data-en="Diamond planters">أحواض معيّنة</b><i data-en="Wooden supports">استندات خشب</i></span>
+        <span class="gal__cap"><b data-en="Green geometry">هندسة خضرا</b><i data-en="Wooden supports">استندات خشب</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
       <button class="gal__i gal__i--j rv" data-i="9">
         <img src="interior.webp" alt="جلسة داخلية بإطار خشبي ونباتات معلّقة" loading="lazy" width="526" height="395">
-        <span class="gal__cap"><b data-en="Wood frame">إطار خشبي</b><i data-en="Interior">ديكور داخلي</i></span>
+        <span class="gal__cap"><b data-en="A seat under the leaves">قعدة تحت الشجر</b><i data-en="Interior">ديكور داخلي</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
-      <button class="gal__i gal__i--k rv" data-i="10" data-d="1">
-        <img src="balcony.webp" alt="بلكونة منفّذة بحائط أخضر وأصص معلّقة" loading="lazy" width="900" height="1600">
-        <span class="gal__cap"><b data-en="Hanging pots">أصص معلّقة</b><i data-en="Balcony">بلكونة</i></span>
-        <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-      </button>
-      <button class="gal__i gal__i--l rv" data-i="11" data-d="2">
-        <img src="bamboo.webp" alt="جلسة من البامبو والخوص مع إضاءة دافئة" loading="lazy" width="720" height="880">
-        <span class="gal__cap"><b data-en="Bamboo and palm">بامبو وخوص</b><i data-en="Floor seating">جلسة أرضية</i></span>
-        <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-      </button>
-      <button class="gal__i gal__i--m rv" data-i="12">
+      <button class="gal__i gal__i--k rv" data-i="10">
         <img src="interior-detail.webp" alt="جلسة داخلية وسط الزرع والنباتات المعلّقة" loading="lazy" width="694" height="648">
-        <span class="gal__cap"><b data-en="A seat in the green">جلسة وسط الزرع</b><i data-en="Interior">ديكور داخلي</i></span>
+        <span class="gal__cap"><b data-en="A corner that calms">ركن يهدّي</b><i data-en="Interior">ديكور داخلي</i></span>
         <span class="gal__zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       </button>
     </div>
@@ -538,6 +537,124 @@
   </div>
 </section>
 
+
+<section class="mind" id="mind">
+  <span class="drift drift--1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 16-16 0 10-6 16-16 16Z"/><path d="M8.5 15.5 20 4"/></svg></span><span class="drift drift--3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 16-16 0 10-6 16-16 16Z"/><path d="M8.5 15.5 20 4"/></svg></span>
+  <div class="wrap">
+    <header class="shead shead--center">
+      <p class="eyebrow rv"><i></i><span data-en="Why it works">ليه بتحس بالفرق</span></p>
+      <h2 class="shead__t rv" data-en="Green is not <em>decoration</em>">الأخضر مش <em>ديكور</em> وبس</h2>
+      <p class="shead__d rv" data-d="1" data-en="There is a reason a place with plants feels different the moment you walk in. It is not taste — it is what green does to the person standing in it.">فيه سبب إن أي مكان فيه زرع بتحس فيه إنك مرتاح أول ما تدخله. مش مسألة ذوق — ده اللي الأخضر بيعمله في اللي واقف جواه.</p>
+    </header>
+    <div class="mind__grid bento">
+      <article class="mind__c rv">
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 15.6 12 20 12 20Z"/></svg></span>
+        <h3 data-en="Calm comes faster">الهدوء بييجي أسرع</h3>
+        <p data-en="Studies that measure stress find it drops when the eye lands on green and natural light. The body settles before you even name the reason.">الدراسات اللي بتقيس التوتر بتلاقيه بيقل لما العين تقع على أخضر وضوء طبيعي. الجسم بيهدى قبل ما انت نفسك تعرف السبب.</p>
+      </article>
+      <article class="mind__c rv" data-d="1">
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/></svg></span>
+        <h3 data-en="Focus lasts longer">التركيز بيعيش أطول</h3>
+        <p data-en="Screens and detail wear attention down. A natural view gives it back — which is why work done beside planting tends to get finished.">الشاشات والتفاصيل بتستهلك التركيز. المشهد الطبيعي بيرجّعه — عشان كده الشغل اللي جنبه زرع بيخلص أسرع.</p>
+      </article>
+      <article class="mind__c rv" data-d="2">
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9a3 3 0 1 0-3-3M3 12h13a3 3 0 1 1-3 3M3 16h7a2.6 2.6 0 1 1-2.6 2.6"/></svg></span>
+        <h3 data-en="Better air">نَفَس أحسن</h3>
+        <p data-en="Plants take in part of what hangs in the air and add a little moisture. It is a real effect, not a replacement for opening a window.">النبات بيسحب جزء من اللي معلّق في الهوا ويزوّد رطوبة بسيطة. تأثير حقيقي، بس مش بديل عن إنك تفتح شباك.</p>
+      </article>
+      <article class="mind__c rv" data-d="3">
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13Z"/></svg></span>
+        <h3 data-en="Work moves">الشغل بيمشي</h3>
+        <p data-en="Offices with planting report better mood and attention, and the difference shows in how people work together, not only alone.">المكاتب اللي فيها زرع بتسجّل مزاج وتركيز أحسن، والفرق بيبان في الشغل الجماعي كمان مش لوحدك بس.</p>
+      </article>
+      <article class="mind__c rv" data-d="4">
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg></span>
+        <h3 data-en="A place that feels like home">مكان تحس فيه بالبيت</h3>
+        <p data-en="Feeling at home in a place is tied to what is alive in it. One plant in the corner changes a whole room, and it costs almost nothing.">الإحساس إنك في بيتك مرتبط باللي فيه حياة. نبات واحد في الركن بيغيّر إحساس أوضة كاملة، وتكلفته تقريبًا ولا حاجة.</p>
+      </article>
+    </div>
+    <ul class="counts">
+      <li class="rv"><b class="count" data-to="5">5</b><span data-en="services">خدمات</span></li>
+      <li class="rv" data-d="1"><b class="count" data-to="11">11</b><span data-en="projects in the gallery">مشروع في المعرض</span></li>
+      <li class="rv" data-d="2"><b class="count" data-to="16">16</b><span data-en="plants in the library">نبات في المكتبة</span></li>
+      <li class="rv" data-d="3"><b class="count" data-to="4">4</b><span data-en="plant families">فئات نبات</span></li>
+    </ul>
+  </div>
+</section>
+<section class="books" id="books">
+  <span class="drift drift--2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 16-16 0 10-6 16-16 16Z"/><path d="M8.5 15.5 20 4"/></svg></span>
+  <div class="wrap books__in">
+    <header class="shead shead--row">
+      <div>
+        <p class="eyebrow rv"><i></i><span data-en="If you like reading">لو بتحب تقرا</span></p>
+        <h2 class="shead__t rv" data-en="Books about what plants <em>do</em> to us">كتب عن اللي النبات <em>بيعملوه</em> فينا</h2>
+      </div>
+      <p class="shead__d rv" data-d="1" data-en="Five real books, in the names they are published under, so you can find them easily. They are written in English, and they are where most of the talk about green and the mind comes from.">خمس كتب حقيقية بأسمائها اللي اتنشرت بيها عشان تلاقيها بسهولة. مكتوبة بالإنجليزي، وهي أصل معظم الكلام اللي بتسمعه عن الأخضر والنفسية.</p>
+    </header>
+    <ol class="books__l">
+      <li class="books__i rv">
+        <span class="books__n">01</span>
+        <div>
+          <h3>Biophilia</h3>
+          <p class="books__a" dir="ltr">Edward O. Wilson · 1984</p>
+          <p data-en="The book that started it: humans are wired to lean toward whatever is alive.">الكتاب اللي بدأ الحكاية: البشر مخلوقين يميلوا لأي حاجة فيها حياة.</p>
+        </div>
+      </li>
+      <li class="books__i rv" data-d="1">
+        <span class="books__n">02</span>
+        <div>
+          <h3>The Well-Gardened Mind</h3>
+          <p class="books__a" dir="ltr">Sue Stuart-Smith · 2020</p>
+          <p data-en="A psychiatrist on what gardening does to a person, written from her own practice.">طبيبة نفسية بتشرح اللي البستنة بتعمله في الإنسان، من عيادتها هي.</p>
+        </div>
+      </li>
+      <li class="books__i rv" data-d="2">
+        <span class="books__n">03</span>
+        <div>
+          <h3>The Nature Fix</h3>
+          <p class="books__a" dir="ltr">Florence Williams · 2017</p>
+          <p data-en="A journalist follows the research on what a few minutes outside does to the brain.">صحفية بتتبع الأبحاث اللي بتقيس اللي بتعمله دقايق بره في المخ.</p>
+        </div>
+      </li>
+      <li class="books__i rv" data-d="3">
+        <span class="books__n">04</span>
+        <div>
+          <h3>Last Child in the Woods</h3>
+          <p class="books__a" dir="ltr">Richard Louv · 2005</p>
+          <p data-en="On children growing up away from green, and what it costs them.">عن أطفال بيكبروا بعيد عن الأخضر، واللي بيتدفع تمنه.</p>
+        </div>
+      </li>
+      <li class="books__i rv" data-d="4">
+        <span class="books__n">05</span>
+        <div>
+          <h3>Forest Bathing</h3>
+          <p class="books__a" dir="ltr">Qing Li · 2018</p>
+          <p data-en="The Japanese practice of walking slowly among trees, explained by the doctor who studies it.">المشي الهادي بين الشجر — اليابانيون بيسموه شينرين يوكو — بيشرحه الطبيب اللي بيدرسه.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="where" id="where">
+  <span class="drift drift--1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 16-16 0 10-6 16-16 16Z"/><path d="M8.5 15.5 20 4"/></svg></span><span class="drift drift--3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 16-16 0 10-6 16-16 16Z"/><path d="M8.5 15.5 20 4"/></svg></span>
+  <div class="wrap where__in">
+    <div class="where__copy">
+      <p class="eyebrow rv"><i></i><span data-en="Where we work">نطاق الشغل</span></p>
+      <h2 class="where__t rv" data-en="Not <em>Alexandria</em> only">مش <em>إسكندرية</em> بس</h2>
+      <p class="where__d rv" data-d="1" data-en="We work in Alexandria and in other governorates too. The visit and the delivery change with the governorate and the distance, so tell us where you are and we will tell you straight.">بنشتغل في الإسكندرية وفي محافظات تانية كمان. المعاينة والتوريد بيختلفوا حسب المحافظة والمسافة، فقولنا انت فين وإحنا نقولك على طول.</p>
+      <a class="btn btn--wa rv" data-d="2" href="https://wa.me/201148460438?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%86%D9%8A%D8%AA%D8%B4%D8%B1%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%86%20" target="_blank" rel="noopener"><span data-en="Tell us your governorate">قولنا محافظتك</span></a>
+    </div>
+    <div class="where__viz" aria-hidden="true">
+      <svg class="where__svg" viewBox="0 0 420 300" fill="none">
+        <path class="where__route" d="M60 220C120 150 210 190 270 120S350 70 372 62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 10"/>
+        <g class="where__pin where__pin--a"><circle cx="60" cy="220" r="7"/><circle class="where__ring" cx="60" cy="220" r="7"/></g>
+        <g class="where__pin where__pin--b"><circle cx="372" cy="62" r="7"/><circle class="where__ring" cx="372" cy="62" r="7"/></g>
+      </svg>
+      <span class="where__lbl where__lbl--a" data-en="Alexandria">الإسكندرية</span>
+      <span class="where__lbl where__lbl--b" data-en="And your governorate?">ومحافظتك؟</span>
+    </div>
+  </div>
+</section>
 <section class="mat" id="materials">
   <div class="wrap mat__grid">
     <div class="mat__l">
@@ -554,7 +671,7 @@
       </ul>
     </div>
     <figure class="mat__fig rv" data-d="1">
-      <img src="p-wood-trellis.webp" alt="استند خشب رأسي بأحواض خشب ملونة ونباتات في بلكونة" loading="lazy" width="592" height="960">
+      <img class="kb" src="p-wood-trellis.webp" alt="استند خشب رأسي بأحواض خشب ملونة ونباتات في بلكونة" loading="lazy" width="592" height="960">
       <figcaption data-en="Wood, palm and warm light">خشب، خوص، وإضاءة دافئة</figcaption>
     </figure>
   </div>
@@ -596,7 +713,7 @@
     <div class="vid-grid">
       <a class="vid rv" href="https://www.facebook.com/share/r/154JcEJ0Pqg/" target="_blank" rel="noopener">
         <span class="vid__media">
-          <img src="p-grass-swing.webp" alt="فيديو من مشاريع نيتشر — بلكونة بنجيل صناعى وأرجوحة" loading="lazy" width="960" height="1280">
+          <img class="kb" src="p-grass-swing.webp" alt="فيديو من مشاريع نيتشر — بلكونة بنجيل صناعى وأرجوحة" loading="lazy" width="960" height="1280">
           <span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5-9-5.5Z" fill="currentColor"/></svg></span>
         </span>
         <span class="vid__b">
@@ -606,7 +723,7 @@
       </a>
       <a class="vid rv" data-d="1" href="https://www.facebook.com/share/r/1P7XrnZ7eL/" target="_blank" rel="noopener">
         <span class="vid__media">
-          <img src="p-wood-lattice.webp" alt="فيديو من مشاريع نيتشر — استند خشب وأصص ملونة" loading="lazy" width="1000" height="1250">
+          <img class="kb" src="p-wood-lattice.webp" alt="فيديو من مشاريع نيتشر — استند خشب وأصص ملونة" loading="lazy" width="1000" height="1250">
           <span class="vid__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5-9-5.5Z" fill="currentColor"/></svg></span>
         </span>
         <span class="vid__b">
@@ -677,7 +794,7 @@
 <footer class="ft">
   <div class="wrap ft__in">
     <div class="ft__brand">
-      <img src="emblem.webp" alt="" width="828" height="1146" loading="lazy">
+      <img src="logo-mark.webp" alt="" width="512" height="512" loading="lazy">
       <div>
         <b data-en="Nature for Natural Decoration">نيتشر للديكور الطبيعي</b>
         <i>NATURE — FOR NATURAL DECORATION</i>
@@ -690,9 +807,16 @@
       <a href="#wood" data-en="Wooden supports">استندات خشب</a>
       <a href="#work" data-en="Our work">أعمالنا</a>
       <a href="#plants" data-en="Plant library">النباتات</a>
+      <a href="#mind" data-en="Why green">ليه أخضر</a>
+      <a href="#books" data-en="Books">كتب</a>
+      <a href="#where" data-en="Where we work">نطاق الشغل</a>
       <a href="#videos" data-en="Videos">فيديوهات</a>
       <a href="#contact" data-en="Contact">تواصل</a>
     </nav>
+    <button class="ft__menu" id="ftMenu" type="button" aria-controls="drawer" aria-expanded="false">
+      <i aria-hidden="true"><span></span><span></span><span></span></i>
+      <b data-en="Open the menu">افتح القائمة</b>
+    </button>
     <div class="ft__c">
       <a href="tel:+201148460438" dir="ltr">+20 11 48460438</a>
       <a href="https://wa.me/201148460438" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a>
@@ -703,6 +827,28 @@
     <p>© <span id="yr">2026</span> <span data-en="Nature for Natural Decoration — all rights reserved.">نيتشر للديكور الطبيعي — جميع الحقوق محفوظة.</span></p>
     <p data-en="Alexandria, Egypt">الإسكندرية، مصر</p>
   </div>
+  <details class="ft__cr">
+    <summary><span data-en="Photo credits">مصادر صور النباتات</span></summary>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Aloe_vera_flower_inset.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" target="_blank" rel="noopener nofollow">Aloe vera</a> — Wikimedia Commons — Wikimedia Commons</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg" target="_blank" rel="noopener nofollow">Basil</a> — Photo by David J. Stang — CC BY-SA 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Various_Cactaceae.jpg" target="_blank" rel="noopener nofollow">Cactus</a> — G. Mütrel, Leipzig ; Berlin ; Wien : F.A. Brockhaus — Public domain</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Dracaena_reflexa.JPG" target="_blank" rel="noopener nofollow">Dracaena</a> — No machine-readable author provided. B.navez assumed (based  — CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Echeveria_lilacina_habit.jpg" target="_blank" rel="noopener nofollow">Echeveria</a> — Willow Coville — CC BY-SA 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Pelargonium_cucullatum_Contour_Path_Rhodes_Mem.JPG" target="_blank" rel="noopener nofollow">Geranium</a> — Andrew massyn — CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Single_lavender_flower02.jpg" target="_blank" rel="noopener nofollow">Lavender</a> — User:Fir0002 — GFDL 1.2</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tagetes_erecta_chendumalli_chedi.jpg" target="_blank" rel="noopener nofollow">Marigold</a> — Ezhuttukari — CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mentha_spicata-IMG_6186.jpg" target="_blank" rel="noopener nofollow">Mint</a> — C T Johansson — CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:PansyScan_(cropped).jpg" target="_blank" rel="noopener nofollow">Pansy</a> — Osnat Ravid Amir — CC BY-SA 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Pet%C3%BAnia_(do_tupi_petyma,_%27tabaco%27).jpg" target="_blank" rel="noopener nofollow">Petunia</a> — Gabriel Collares — CC BY 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Money_Plant_(Epipremnum_aureum)_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" target="_blank" rel="noopener nofollow">Pothos</a> — Wikimedia Commons — Wikimedia Commons</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Rosemary_in_bloom.JPG" target="_blank" rel="noopener nofollow">Rosemary</a> — Margalob — CC BY-SA 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sedum_acre_single_-_Niitv%C3%A4lja.jpg" target="_blank" rel="noopener nofollow">Sedum</a> — Ivar Leidus — CC BY-SA 4.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Snake_Plant_(Sansevieria_trifasciata_%27Laurentii%27).jpg" target="_blank" rel="noopener nofollow">Snake plant</a> — Mokkie — CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Zamioculcas_zamiifolia_1.jpg" target="_blank" rel="noopener nofollow">ZZ plant</a> — User:WeFt — CC BY-SA 3.0</li>
+    </ul>
+    <p data-en="Plant photographs from Wikimedia Commons, under the licence shown beside each one.">صور النباتات من ويكيميديا كومنز، بالتراخيص المكتوبة جانب كل صورة.</p>
+  </details>
 </footer>
 
 <a class="fab" href="https://wa.me/201148460438" target="_blank" rel="noopener" aria-label="تواصل على واتساب">
@@ -726,6 +872,6 @@
   <p class="lb__count" id="lbCount" dir="ltr"></p>
 </div>
 
-<script src="script.js?v=3" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="script.js?v=5" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
