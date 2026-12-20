@@ -523,6 +523,7 @@
   var SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg>';
   var DROP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c3.4 4 5.4 6.6 5.4 9.3A5.4 5.4 0 0 1 12 18a5.4 5.4 0 0 1-5.4-5.5C6.6 9.8 8.6 7.2 12 3.2Z"/></svg>';
 
+  var photoNames = {"rosemary": "Salvia rosmarinus", "mint": "Mentha spicata", "basil": "Ocimum basilicum", "lavender": "Lavandula angustifolia", "zz-plant": "Zamioculcas zamiifolia", "pothos": "Epipremnum aureum", "snake-plant": "Dracaena trifasciata", "dracaena": "Dracaena reflexa var. angustifolia", "peace-lily": "Spathiphyllum wallisii", "spider-plant": "Chlorophytum comosum", "areca-palm": "Dypsis lutescens", "rubber-plant": "Ficus elastica", "petunia": "Petunia × atkinsiana", "geranium": "Pelargonium × hortorum", "marigold": "Tagetes erecta", "pansy": "Viola × wittrockiana", "bougainvillea": "Bougainvillea glabra", "jasmine": "Jasminum sambac", "aloe-vera": "Aloe vera", "echeveria": "Echeveria lilacina", "sedum": "Sedum acre", "jade": "Crassula ovata", "portulaca": "Portulaca grandiflora"};
   function renderPlants(){
     if(!grid) return;
     var en=curLang==='en';
@@ -531,9 +532,9 @@
       var slug = p.en.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
       var nm = en ? p.en : p.ar;
       return '<article class="pl-card" style="animation-delay:'+(i*40)+'ms">'
-        +'<div class="pl-card__img"><img src="plant-'+slug+'.webp" alt="'+nm+'" loading="lazy" width="720" height="900">'
-        +'<div class="pl-card__ov"><h3>'+nm+'</h3><span class="pl-card__lat">'+(en?p.lat:p.en)+'</span></div></div>'
+        +'<figure class="pl-card__img"><img src="plant-'+slug+'.webp?v=8" alt="'+nm+' ('+photoNames[slug]+')" loading="lazy" decoding="async" width="720" height="900"></figure>'
         +'<div class="pl-card__b">'
+        +'<div class="pl-card__title"><h3>'+nm+'</h3><bdi lang="la" class="pl-card__lat">'+photoNames[slug]+'</bdi></div>'
         +'<p class="pl-card__shape">'+(en?p.shapeEn:p.shapeAr)+'</p>'
         +'<p class="pl-card__row">'+SUN+'<span>'+(en?p.lightEn:p.lightAr)+'</span></p>'
         +'<p class="pl-card__row">'+DROP+'<span>'+(en?p.waterEn:p.waterAr)+'</span></p>'

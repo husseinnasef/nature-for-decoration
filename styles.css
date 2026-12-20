@@ -1107,3 +1107,39 @@ html[data-motion="off"] .ambient-pane{display:none}
 .motion-switch{display:inline-flex;text-decoration:underline;text-underline-offset:.2em;padding:7px 0;color:inherit;font-size:.8rem}
 .motion-switch .motion-on,[data-motion="off"] .motion-switch .motion-off{display:none}
 [data-motion="off"] .motion-switch .motion-on{display:inline}
+
+/* V8 botanical portraits: photo, name and care each have their own space. */
+.pl-card{border-radius:22px;gap:0;min-inline-size:0}
+.pl-card__img{margin:clamp(9px,1.3vw,19px) clamp(9px,1.3vw,19px) 0;
+  aspect-ratio:1.13/1;isolation:isolate;border-radius:48% 48% 16px 16px / 27% 27% 16px 16px;
+  box-shadow:0 11px 20px -12px rgba(9,35,22,.43)}
+.pl-card__img::after{display:none}
+.pl-card__img img{object-position:50% 47%}
+.pl-card:hover .pl-card__img img{transform:scale(1.045)}
+.pl-card__title{display:grid;justify-items:start;gap:2px;margin-block:0 5px}
+.pl-card__title h3{font:600 clamp(.96rem,1.45vw,1.26rem)/1.3 var(--fd);color:var(--ink)}
+.pl-card__title .pl-card__lat{display:block;font:italic 500 clamp(.73rem,1vw,.94rem)/1.18 var(--fl);text-align:start;color:var(--muted);overflow-wrap:anywhere}
+.pl-card__b{padding-block-start:15px}
+[data-theme="dark"] .pl-card__title h3{color:var(--paper)}
+[data-theme="dark"] .pl-card__title .pl-card__lat{color:var(--leaf-3)}
+
+/* Stationary pot. A stem grows, its leaves unfold, and the full house-mark emerges. */
+.growmark{--grow-time:11s;display:inline-block;flex:none;position:relative;aspect-ratio:1;width:clamp(38px,4.4vw,52px);vertical-align:middle}
+.seal .growmark{width:55%}
+.ft__brand .growmark{width:clamp(40px,4vw,54px)}
+.growmark .growmark__pot,.growmark .growmark__crown,.growmark .growmark__plant{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;animation:none;transform:none}
+.growmark .growmark__pot{clip-path:inset(66% 0 0);z-index:3}
+.growmark .growmark__crown{clip-path:inset(0 0 33%);z-index:2;animation:crownGrow var(--grow-time) ease-in-out infinite}
+.growmark .growmark__plant{z-index:1;overflow:hidden;animation:sproutFade var(--grow-time) linear infinite}
+.growmark__stem{stroke-dasharray:1;stroke-dashoffset:0;animation:stemGrow var(--grow-time) cubic-bezier(.25,.62,.35,1) infinite}
+.growmark__leaf,.growmark__bud{transform-box:fill-box;transform-origin:center bottom;animation:leafGrow var(--grow-time) ease-out infinite}
+.growmark__leaf--b{animation-name:leafGrowB}.growmark__leaf--c{animation-name:leafGrowC}.growmark__bud{animation-name:budGrow}
+@keyframes crownGrow{0%,100%{opacity:1;clip-path:inset(0 0 33%)}12%,37%{opacity:0;clip-path:inset(65% 0 33%)}57%,90%{opacity:1;clip-path:inset(0 0 33%)}}
+@keyframes sproutFade{0%,8%,50%,100%{opacity:0}15%,36%{opacity:1}}
+@keyframes stemGrow{0%,11%{stroke-dashoffset:1}33%,100%{stroke-dashoffset:0}}
+@keyframes leafGrow{0%,18%{transform:scale(.03);opacity:0}28%,100%{transform:scale(1);opacity:1}}
+@keyframes leafGrowB{0%,23%{transform:scale(.03);opacity:0}34%,100%{transform:scale(1);opacity:1}}
+@keyframes leafGrowC{0%,27%{transform:scale(.03);opacity:0}37%,100%{transform:scale(1);opacity:1}}
+@keyframes budGrow{0%,31%{transform:scale(.1);opacity:0}39%{transform:scale(1.2);opacity:1}45%,100%{transform:scale(.85);opacity:0}}
+html[data-motion="off"] .growmark .growmark__crown{animation:none;opacity:1;clip-path:inset(0 0 33%)}
+html[data-motion="off"] .growmark .growmark__plant{display:none}
