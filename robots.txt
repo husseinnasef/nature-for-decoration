@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nature.decor.spottt.com/sitemap.xml
