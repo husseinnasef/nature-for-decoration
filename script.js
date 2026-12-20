@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var RM = document.documentElement.getAttribute('data-motion') === 'off';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
@@ -369,102 +369,143 @@
 
   var PLANTS=[
     {c:'herb',ar:'إكليل الجبل',en:'Rosemary',lat:'Salvia rosmarinus',
-     shapeAr:'أوراق إبرية كثيفة على ساق خشبي، وريحته قوية بمجرد ما تلمسه.',
-     shapeEn:'Dense needle-like leaves on a woody stem, strongly scented as soon as you touch it.',
-     lightAr:'شمس مباشرة ٦ ساعات على الأقل.',lightEn:'Direct sun, 6 hours or more.',
-     waterAr:'لما سطح التربة يجف — تربة حصوية سريعة التصريف.',waterEn:'When the surface dries out — gritty, fast-draining soil.',
-     tipAr:'من أعشاب البحر المتوسط: بيحب الشمس والجفاف، والري الزيادة بتقتله أسرع من العطش.',
-     tipEn:'A Mediterranean herb: it likes sun and dry spells, and overwatering kills it faster than thirst.'},
+     shapeAr:'أوراق إبرية على ساق خشبي، ريحته بتطلع بمجرد اللمس.',shapeEn:'Needle-like leaves on a woody stem, scented as soon as you touch it.',
+     lightAr:'شمس كاملة، ٦ ساعات أو أكتر.',lightEn:'Full sun, 6 hours or more.',
+     waterAr:'تربة جيدة التصريف، وسيبها تنشف بين الريات.',waterEn:'Well-drained soil; let it dry between waterings.',
+     tipAr:'الري الزيادة هو أكتر سبب لموته — مش العطش.',tipEn:'Overwatering is the most common cause of death, not drought.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/'}},
     {c:'herb',ar:'النعناع',en:'Mint',lat:'Mentha',
-     shapeAr:'أوراق مسننة وريحتها نعناع واضحة، وبينتشر بسرعة على الأرض.',
-     shapeEn:'Serrated leaves with a clear mint scent that spreads fast along the ground.',
-     lightAr:'شمس إلى نصف ظل.',lightEn:'Sun to partial shade.',
-     waterAr:'تربة رطبة باستمرار، من غير ما تغرق.',waterEn:'Keep the soil moist, never waterlogged.',
-     tipAr:'ازرعه في أصيص لوحده — بينتشر وبياخد مساحة أي نبات جنبه.',
-     tipEn:'Plant it in its own pot — it spreads and takes over whatever grows next to it.'},
+     shapeAr:'أوراق مسننة بريحة نعناع واضحة، وبينتشر بسرعة.',shapeEn:'Serrated leaves with a clear mint scent that spreads fast.',
+     lightAr:'شمس أو نصف ظل.',lightEn:'Sun or partial shade.',
+     waterAr:'تربة رطبة على طول.',waterEn:'Keep the soil moist.',
+     tipAr:'ازرعه في أصيص لوحده أو أصيص مدفون — بيمد جذوره وبياخد المكان.',tipEn:'Grow it in its own pot, or sink a pot in the ground — it spreads and takes over.',
+     src:{n:'RHS',u:'https://www.rhs.org.uk/herbs/mint/grow-your-own'}},
     {c:'herb',ar:'الريحان',en:'Basil',lat:'Ocimum basilicum',
-     shapeAr:'أوراق ناعمة عريضة، ولونه أخضر فاتح.',shapeEn:'Soft, broad leaves in a bright green.',
-     lightAr:'شمس ٤ إلى ٦ ساعات.',lightEn:'Sun for 4 to 6 hours.',
-     waterAr:'ري منتظم، والتربة تفضل رطبة شوية.',waterEn:'Regular watering, keeping the soil slightly moist.',
-     tipAr:'اقرط الأزهار أول ما تظهر عشان يفضل ورق وتفضل ريحته.',tipEn:'Pinch off the flowers as they appear so it stays leafy and keeps its scent.'},
-    {c:'herb',ar:'اللافندر',en:'Lavender',lat:'Lavandula',
-     shapeAr:'سنابل بنفسجية فوق أوراق رمادية رفيعة.',shapeEn:'Purple spikes above narrow grey-green leaves.',
-     lightAr:'شمس كاملة.',lightEn:'Full sun.',
-     waterAr:'ري قليل، وتربة فقيرة جيدة التصريف.',waterEn:'Little water, poor but well-draining soil.',
-     tipAr:'الرطوبة والتربة الثقيلة أكبر عدو ليه — لو التصريف ضعيف مش هيعيش.',
-     tipEn:'Damp, heavy soil is its worst enemy — with poor drainage it will not survive.'},
+     shapeAr:'أوراق ناعمة عريضة، أخضر فاتح أو بنفسجي.',shapeEn:'Soft broad leaves, light green or purple.',
+     lightAr:"شمس مباشرة، ٦ ساعات أو أكتر في مكان دافي.",lightEn:"Full sun (at least 6 hours of direct light) in a warm spot.",
+     waterAr:"خلّي التربة رطبة من غير ما تغرق، واستخدم خليط زراعة كويس التصريف.",waterEn:"Keep the soil moist without soaking it; use a free-draining potting mix.",
+     tipAr:"اقرط القمم وبراعم الزهور عشان النبات يتفرّع ويطلع ورق أكتر.",tipEn:"Pinch out the stem tips and flower buds to encourage branching and leafy growth.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/ocimum-basilicum/'}},
+    {c:'herb',ar:'اللافندر',en:'Lavender',lat:'Lavandula angustifolia',
+     shapeAr:'سنابل بنفسجية فوق أوراق رمادية رفيعة.',shapeEn:'Purple spikes above narrow grey leaves.',
+     lightAr:'شمس كاملة ٦ ساعات.',lightEn:'Full sun, 6 hours.',
+     waterAr:'مية قليلة وتربة جيدة التصريف.',waterEn:'Little water, well-drained soil.',
+     tipAr:'التصريف أهم من أي حاجة — الشتا الرطب والتربة الثقيلة بيقتلوه.',tipEn:'Drainage matters most — a wet winter in heavy soil kills it.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/'}},
     {c:'shade',ar:'زاميا',en:'ZZ plant',lat:'Zamioculcas zamiifolia',
-     shapeAr:'سيقان رأسية بأوراق لامعة غامقة.',shapeEn:'Upright stems with glossy, dark leaves.',
-     lightAr:'إضاءة ضعيفة إلى متوسطة، من غير شمس مباشرة.',lightEn:'Low to medium light, no direct sun.',
-     waterAr:'لما التربة تجف تمامًا — كل أسبوعين تقريبًا.',waterEn:'When the soil is fully dry — roughly every two weeks.',
-     tipAr:'من أسهل النباتات اللي تعيش في مكان ضوؤه قليل، والري الزيادة بتعفّن جذوره.',
-     tipEn:'One of the easiest plants for a dim corner, and overwatering rots its roots.'},
+     shapeAr:'سيقان رأسية بأوراق لامعة غامقة.',shapeEn:'Upright stems with glossy dark leaves.',
+     lightAr:'ظل جزئي لظل عميق، من غير شمس مباشرة.',lightEn:'Partial to deep shade, no direct sun.',
+     waterAr:'سيب التربة تنشف تمامًا قبل الري.',waterEn:'Let the soil dry fully before watering.',
+     tipAr:'بيتحمل الإهمال أكتر من الاهتمام — الري الزيادة بتعفّن ريزوماته.',tipEn:'It handles neglect better than care — overwatering rots its rhizomes.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/'}},
     {c:'shade',ar:'بوتس',en:'Pothos',lat:'Epipremnum aureum',
-     shapeAr:'أوراق قلبية متدلية على سواقي طويلة.',shapeEn:'Heart-shaped leaves trailing on long vines.',
-     lightAr:'ضوء غير مباشر، وبيتحمل الإضاءة الضعيفة.',lightEn:'Indirect light, and it tolerates low light.',
-     waterAr:'لما التربة تجف، وبيرتاح لو نسيتها شوية.',waterEn:'When the soil dries, and it forgives being forgotten.',
-     tipAr:'بيتكاثر بسهولة من عقلة في كوب مية — مناسب للأرفف والأصص المعلّقة.',
-     tipEn:'Easy to propagate from a cutting in a glass of water — good on shelves and in hanging pots.'},
-    {c:'shade',ar:'سانسيفيريا (جلد النمر)',en:'Snake plant',lat:'Sansevieria trifasciata',
+     shapeAr:'أوراق قلبية على سواقي متدلية طويلة.',shapeEn:'Heart-shaped leaves on long trailing vines.',
+     lightAr:'ضوء غير مباشر ساطع، وبيعيش في الإضاءة الضعيفة.',lightEn:'Bright indirect light, and survives low light.',
+     waterAr:'سيب سطح التربة ينشف بين الريات.',waterEn:'Let the top of the soil dry between waterings.',
+     tipAr:'بيتكاثر بعقلة في كوب مية — مناسب للأرفف والأصص المعلّقة.',tipEn:'Propagates from a cutting in a glass of water — good on shelves and hanging pots.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/epipremnum-aureum/'}},
+    {c:'shade',ar:'سانسيفيريا (جلد النمر)',en:'Snake plant',lat:'Dracaena trifasciata',
      shapeAr:'أوراق رأسية صلبة بحواف صفرا.',shapeEn:'Stiff upright leaves edged in yellow.',
-     lightAr:'من الضوء الضعيف للشمس، وبيتحمل الاتنين.',lightEn:'From low light to sun, and copes with both.',
-     waterAr:'كل أسبوعين في الصيف، وأقل بكتير في الشتا.',waterEn:'Every two weeks in summer, far less in winter.',
-     tipAr:'بينضّف الهوا وبيتحمل الإهمال، وأكتر حاجة بتقتله هي المية الزيادة.',
-     tipEn:'Cleans the air and tolerates neglect; the main thing that kills it is too much water.'},
-    {c:'shade',ar:'دراسينا',en:'Dracaena',lat:'Dracaena marginata',
+     lightAr:'شمس جزئية ٢ إلى ٦ ساعات، وبيتحمل الإضاءة الضعيفة جدًا.',lightEn:'Partial sun 2 to 6 hours, and tolerates very low light.',
+     waterAr:'سيب التربة تنشف بين الريات، وفي الشتا قلّل جدًا.',waterEn:'Let the soil dry between waterings, and cut right back in winter.',
+     tipAr:'اسمه العلمي اتغيّر من Sansevieria لـ Dracaena — نفس النبات.',tipEn:'Its scientific name changed from Sansevieria to Dracaena — same plant.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/sansevieria-trifasciata/'}},
+    {c:'shade',ar:'دراسينا',en:'Dracaena',lat:'Dracaena reflexa var. angustifolia',
      shapeAr:'ساق رفيع وأوراق طويلة مدببة بحواف حمرا.',shapeEn:'A slim stem with long pointed leaves edged in red.',
-     lightAr:'ضوء غير مباشر ساطع.',lightEn:'Bright indirect light.',
-     waterAr:'ري معتدل لما التربة تجف من فوق.',waterEn:'Moderate watering when the top of the soil dries.',
-     tipAr:'حساس للمية اللي فيها أملاح عالية — سيب المية يوم قبل ما تسقي.',
-     tipEn:'Sensitive to salty water — let tap water stand a day before using it.'},
+     lightAr:"ضوء غير مباشر أو ظل خفيف.",lightEn:"Indirect light or light shade.",
+     waterAr:"استخدم خليط أصص كويس التصريف، وسيب سطح التربة ينشف بين الريات.",waterEn:"Use a free-draining potting mix and let the surface dry between waterings.",
+     tipAr:"تجنّب إن الأصيص يفضل واقف في المية.",tipEn:"Do not leave the pot standing in water.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/dracaena-reflexa-var-angustifolia/'}},
+    {c:'shade',ar:'سباثيفيلم (زنبق السلام)',en:'Peace lily',lat:'Spathiphyllum wallisii',
+     shapeAr:'أوراق غامقة عريضة وزهرة بيضا فوق ساق رفيعة.',shapeEn:'Broad dark leaves with a white spathe on a slim stem.',
+     lightAr:"ضوء غير مباشر ومن غير شمس مباشرة.",lightEn:"Indirect light, away from direct sun.",
+     waterAr:"خلّي التربة رطبة مش مشبّعة، في خليط كويس التصريف.",waterEn:"Keep the mix moist but not saturated; use a free-draining potting mix.",
+     tipAr:"الجزء الأبيض اللي حوالين الزهرة اسمه القِنابة.",tipEn:"The white structure around the tiny flowers is called a spathe.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/spathiphyllum/'}},
+    {c:'shade',ar:'كلوروفيتوم (نبات العنكبوت)',en:'Spider plant',lat:'Chlorophytum comosum',
+     shapeAr:'أوراق رفيعة مخططة بتتدلى من الأصيص.',shapeEn:'Narrow striped leaves arching out of the pot.',
+     lightAr:'إضاءة متوسطة، ومن غير شمس مباشرة.',lightEn:'Medium light, no direct sun.',
+     waterAr:'تربة رطبة ورطوبة هوا متوسطة.',waterEn:'Moist soil and medium humidity.',
+     tipAr:'بيطلّع نباتات صغيرة على أفرع — تفصلها وتزرعها لوحدها.',tipEn:'Sends out baby plants on runners you can separate and pot up.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/chlorophytum-comosum/'}},
+    {c:'shade',ar:'نخل أريكا',en:'Areca palm',lat:'Dypsis lutescens',
+     shapeAr:'سعف ريشي كثيف على سوق متعددة.',shapeEn:'Dense feathery fronds on clustered stems.',
+     lightAr:'مكان بضوء غير مباشر ساطع.',lightEn:'A bright spot with indirect light.',
+     waterAr:'تربة رطبة بس مش غرقانة، ورطوبة هوا عالية.',waterEn:'Moist but not soggy soil, and high humidity.',
+     tipAr:'أطراف السعف بتحرق في الهوا الجاف — باعد بينه وبين التكييف.',tipEn:'Frond tips burn in dry air — keep it away from the AC.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/dypsis-lutescens/'}},
+    {c:'shade',ar:'فيكس مطاطي',en:'Rubber plant',lat:'Ficus elastica',
+     shapeAr:'أوراق كبيرة سميكة لامعة، أخضر غامق أو مخططة.',shapeEn:'Large thick glossy leaves, dark green or variegated.',
+     lightAr:"ضوء غير مباشر ساطع أو ظل جزئي.",lightEn:"Bright indirect light or partial shade.",
+     waterAr:"سيب التربة تنشف شوية بين الريات، واستخدم خليط أصص كويس التصريف.",waterEn:"Allow the mix to dry somewhat between waterings; use a free-draining potting mix.",
+     tipAr:"احميه من شمس بعد الضهر المباشرة.",tipEn:"Protect it from direct afternoon sun.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/ficus-elastica/'}},
     {c:'season',ar:'بيتونيا',en:'Petunia',lat:'Petunia × hybrida',
-     shapeAr:'أزهار متصلة على نبات صغير متفرّع.',shapeEn:'Continuous flowers on a small, branching plant.',
-     lightAr:'شمس مباشرة ٦ ساعات.',lightEn:'Direct sun, 6 hours.',
-     waterAr:'ري يومي في الحر، وتسميد كل أسبوعين.',waterEn:'Daily watering in the heat, feeding every two weeks.',
-     tipAr:'في مصر بتتزرع من أكتوبر لفبراير، وبتزهر لغاية الصيف.',
-     tipEn:'In Egypt it is planted from October to February and flowers into the summer.'},
+     shapeAr:'زهور متصلة على نبات صغير متفرّع.',shapeEn:'Continuous flowers on a small branching plant.',
+     lightAr:"شمس كاملة، ٦ ساعات مباشرة أو أكتر.",lightEn:"Full sun, at least 6 hours of direct light.",
+     waterAr:"ري حسب جفاف التربة، وخليط كويس التصريف.",waterEn:"Water as needed when the mix begins to dry; use a free-draining mix.",
+     tipAr:"الأنواع المتدلية مناسبة للأصص المعلّقة.",tipEn:"Trailing varieties suit hanging baskets.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/petunia-x-hybrida/'}},
     {c:'season',ar:'جرونيا (جيرانيوم)',en:'Geranium',lat:'Pelargonium',
      shapeAr:'عناقيد زهور حمرا أو بمبي فوق أوراق مستديرة.',shapeEn:'Clusters of red or pink flowers over rounded leaves.',
-     lightAr:'شمس ٤ إلى ٦ ساعات.',lightEn:'Sun for 4 to 6 hours.',
-     waterAr:'ري معتدل، وسيب التربة تنشف شوية بين الريات.',waterEn:'Moderate water, letting the soil dry a little between waterings.',
-     tipAr:'شيل الزهور الذابلة عشان تفضل بتزهر طول الموسم — من أشهر نباتات البلكونات في مصر.',
-     tipEn:'Deadhead the faded flowers to keep it blooming all season — a classic balcony plant in Egypt.'},
+     lightAr:'شمس كاملة ٦ ساعات.',lightEn:'Full sun, 6 hours.',
+     waterAr:'معتدل، وسيب التربة تنشف شوية بين الريات.',waterEn:'Moderate; let the soil dry a little between waterings.',
+     tipAr:'شيل الزهور الذابلة عشان تفضل بتزهر طول الموسم.',tipEn:'Deadhead spent flowers to keep it blooming all season.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/pelargonium/'}},
     {c:'season',ar:'ماري جولد',en:'Marigold',lat:'Tagetes',
-     shapeAr:'زهور برتقالي أو أصفر مدوّرة ومزدحمة.',shapeEn:'Round, dense orange or yellow flowers.',
-     lightAr:'شمس كاملة.',lightEn:'Full sun.',
-     waterAr:'ري منتظم من غير غرق.',waterEn:'Regular water without soaking.',
-     tipAr:'ريحته بتطرد حشرات كتير، عشان كده بيتزرع جنب الطماطم والخضار.',
-     tipEn:'Its scent repels many insects, which is why it is planted beside tomatoes and vegetables.'},
+     shapeAr:'زهور برتقالي أو أصفر مدوّرة ومزدحمة.',shapeEn:'Round dense orange or yellow flowers.',
+     lightAr:"شمس كاملة.",lightEn:"Full sun.",
+     waterAr:"اسقِ حسب رطوبة التربة، واستخدم خليط كويس التصريف.",waterEn:"Check the soil before watering and use a free-draining mix.",
+     tipAr:"تحمّل الجفاف بيختلف حسب النوع والصنف.",tipEn:"Drought tolerance varies by species and cultivar.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/tagetes/'}},
     {c:'season',ar:'بانسي',en:'Pansy',lat:'Viola × wittrockiana',
-     shapeAr:'زهور صغيرة بشكل الوش بألوان مختلطة.',shapeEn:'Small face-shaped flowers in mixed colours.',
-     lightAr:'شمس إلى نصف ظل.',lightEn:'Sun to partial shade.',
-     waterAr:'ري معتدل والتربة تفضل رطبة.',waterEn:'Moderate water, keeping the soil moist.',
-     tipAr:'نبات شتوي — بيزهر من الخريف للربيع وبيقف في حر الصيف.',
-     tipEn:'A winter plant — it flowers from autumn to spring and stops in the summer heat.'},
+     shapeAr:'زهور صغيرة بألوان مختلطة.',shapeEn:'Small flowers in mixed colours.',
+     lightAr:'شمس إلى نصف ظل.',lightEn:'Full sun to part shade.',
+     waterAr:'تربة رطبة باستمرار وتصريف كويس.',waterEn:'Consistently moist, well-drained soil.',
+     tipAr:'نبات بارد: بيتزرع في الخريف وبيزهر للربيع.',tipEn:'A cool-season plant: set out in autumn and it flowers to spring.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/viola-x-wittrockiana/'}},
+    {c:'season',ar:'الجهنمية',en:'Bougainvillea',lat:'Bougainvillea glabra',
+     shapeAr:'أفرع متسلقة مغطاة بأوراق ملوّنة بدل الزهر.',shapeEn:'Climbing branches covered in coloured bracts instead of petals.',
+     lightAr:"شمس كاملة، ٦ ساعات مباشرة أو أكتر.",lightEn:"Full sun, at least 6 hours of direct light.",
+     waterAr:"تربة رملية أو طميية كويسة التصريف؛ بتتحمل الجفاف.",waterEn:"Use well-drained sandy or loamy soil; it tolerates dry conditions.",
+     tipAr:"ممكن توجّهها على تعريشة؛ خلي بالك من الأشواك.",tipEn:"Train it on a trellis and watch for thorns.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/bougainvillea/'}},
+    {c:'season',ar:'ياسمين',en:'Jasmine',lat:'Jasminum sambac',
+     shapeAr:'شجيرة صغيرة بأوراق لامعة وزهور بيضا عطرية.',shapeEn:'A small shrub with glossy leaves and fragrant white flowers.',
+     lightAr:"شمس كاملة أو ضوء ساطع.",lightEn:"Full sun or bright light.",
+     waterAr:"خلّي التربة رطبة مع تصريف كويس.",waterEn:"Keep the soil moist but well drained.",
+     tipAr:"اختار مكان منوّر لو هتزرعه في أصيص.",tipEn:"Choose a bright spot if growing it in a container.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/jasminum/'}},
     {c:'succ',ar:'ألوفيرا (الصبار)',en:'Aloe vera',lat:'Aloe vera',
-     shapeAr:'أوراق سميكة مسننة مليانة جل.',shapeEn:'Thick, toothed leaves full of gel.',
-     lightAr:'شمس قوية مباشرة.',lightEn:'Strong direct sun.',
-     waterAr:'كل ٢ إلى ٣ أسابيع، وتربة رملية.',waterEn:'Every 2 to 3 weeks, in sandy soil.',
-     tipAr:'بيفضل يعطش على ما يغرق — والجل اللي جواه بيستخدم للبشرة.',
-     tipEn:'It prefers thirst to drowning — the gel inside is used on skin.'},
+     shapeAr:'أوراق سميكة مسننة مليانة جل.',shapeEn:'Thick toothed leaves full of gel.',
+     lightAr:"شمس كاملة أو ظل جزئي.",lightEn:"Full sun or partial shade.",
+     waterAr:"سيب التربة تنشف تمامًا بين الريات، واستخدم خليط عصاريات سريع التصريف.",waterEn:"Let the mix dry completely between waterings; use a fast-draining succulent mix.",
+     tipAr:"اختار أصيص بفتحات تصريف، وقلّل الري في الشتا.",tipEn:"Choose a pot with drainage holes and water less in winter.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/aloe-vera/'}},
     {c:'succ',ar:'إيشيفيريا',en:'Echeveria',lat:'Echeveria',
      shapeAr:'أوراق مرتّبة في شكل وردة.',shapeEn:'Leaves arranged in a rosette like a rose.',
-     lightAr:'ضوء ساطع ٦ ساعات، وبيتحمل شمس مباشرة.',lightEn:'Bright light for 6 hours, and it takes direct sun.',
-     waterAr:'لما التربة تجف تمامًا.',waterEn:'When the soil is completely dry.',
-     tipAr:'مية على الأوراق نفسها بتعمل بقع — اسقي على التربة بس.',
-     tipEn:'Water on the leaves leaves marks — water the soil only.'},
+     lightAr:'شمس كاملة ٦ ساعات.',lightEn:'Full sun, 6 hours.',
+     waterAr:'لما التربة تنشف تمامًا.',waterEn:'When the soil is fully dry.',
+     tipAr:'بيتحمل الشمس المباشرة، وبيعيش في أصيص صغير.',tipEn:'Takes direct sun, and does well in a small pot.',
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/echeveria/'}},
     {c:'succ',ar:'سيدوم',en:'Sedum',lat:'Sedum',
      shapeAr:'أوراق صغيرة مدوّرة على ساق زاحف.',shapeEn:'Small rounded leaves on a creeping stem.',
-     lightAr:'شمس كاملة.',lightEn:'Full sun.',
-     waterAr:'قليل جدًا، وبيتحمل الحرارة.',waterEn:'Very little, and it handles heat.',
-     tipAr:'من أفضل العصاريات لشمس مصر — بيتحمل الحر أكتر من غيره.',
-     tipEn:'One of the best succulents for Egyptian sun — it handles heat better than most.'},
-    {c:'succ',ar:'كاكتوس',en:'Cactus',lat:'Cactaceae',
-     shapeAr:'جسم مخزّن للمية وأشواك بدل الأوراق.',shapeEn:'A water-storing body with spines instead of leaves.',
-     lightAr:'شمس مباشرة قوية.',lightEn:'Strong direct sun.',
-     waterAr:'نادر — كل ٣ إلى ٤ أسابيع في الصيف، ومرة في الشتا.',waterEn:'Rare — every 3 to 4 weeks in summer, once in winter.',
-     tipAr:'بيحب الأصيص الصغير — الأصيص الكبير بيمسك مية زيادة وبيسوّس الجذور.',
-     tipEn:'It likes a small pot — a big pot holds too much water and rots the roots.'}
+     lightAr:"برّه: شمس كاملة أو جزئية لمعظم الأنواع.",lightEn:"Outdoors: full to partial sun for most species.",
+     waterAr:"استخدم تربة خشنة كويسة التصريف وقلّل الري.",waterEn:"Use a coarse, free-draining mix and water sparingly.",
+     tipAr:"جوه البيت، اختار شباك بيدخل ضوء مباشر.",tipEn:"Indoors, choose a window that gets direct light.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/sedum/'}},
+    {c:'succ',ar:'نبات اليشم',en:'Jade',lat:'Crassula ovata',
+     shapeAr:'أوراق سميكة مستديرة على ساق خشبي.',shapeEn:'Thick round leaves on a woody stem.',
+     lightAr:"مكان منوّر جنب الشباك، مع ظل بعد الضهر لو الشمس قوية.",lightEn:"A bright spot by a window, with some afternoon shade.",
+     waterAr:"اسقِ باعتدال بعد ما التربة تنشف، واستخدم خليط كويس التصريف.",waterEn:"Water moderately once the soil is dry; use a free-draining potting mix.",
+     tipAr:"قلّل الري في الخريف والشتا.",tipEn:"Water less from autumn to late winter.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/crassula-ovata/'}},
+    {c:'succ',ar:'بورتولاكا (رجلة الزهور)',en:'Portulaca',lat:'Portulaca grandiflora',
+     shapeAr:'ساق زاحف وأوراق عصيرية وزهور ملوّنة.',shapeEn:'A creeping stem, fleshy leaves and bright flowers.',
+     lightAr:"شمس كاملة.",lightEn:"Full sun.",
+     waterAr:"تربة رملية أو حصوية سريعة التصريف؛ بتتحمل الجفاف.",waterEn:"Use fast-draining sandy or rocky soil; it tolerates drought.",
+     tipAr:"ممكن تزرعها في أصيص معلّق عشان السيقان تتدلّى.",tipEn:"Try it in a hanging pot where the trailing stems can spill over the edge.",
+     src:{n:'NC State Extension',u:'https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/'}}
   ];
   window.__ND_PLANTS=PLANTS;
 })();
@@ -497,6 +538,8 @@
         +'<p class="pl-card__row">'+SUN+'<span>'+(en?p.lightEn:p.lightAr)+'</span></p>'
         +'<p class="pl-card__row">'+DROP+'<span>'+(en?p.waterEn:p.waterAr)+'</span></p>'
         +'<p class="pl-card__tip">'+(en?p.tipEn:p.tipAr)+'</p>'
+        +'<a class="pl-card__src" href="'+p.src.u+'" target="_blank" rel="noopener noreferrer">'+(en?'Source: ':'المصدر: ')+p.src.n+'</a>'
+        +(slug==='basil'?'<a class="pl-card__src" href="https://www.rhs.org.uk/herbs/basil/grow-your-own" target="_blank" rel="noopener noreferrer">RHS</a>':'')
         +'</div></article>';
     }).join('');
   }
@@ -563,7 +606,7 @@
    V4 — counters, footer menu trigger, tilt, motion guards
    ================================================================== */
 (function () {
-  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var RM = document.documentElement.getAttribute('data-motion') === 'off';
 
 
   /* ---------- V5: text reveal ---------- */
@@ -654,24 +697,52 @@
     });
   }
 
-  /* cursor spotlight (desktop, fine pointer, motion allowed) */
+  /* Section-local background glow, painted below all of its content. */
   if (!RM && window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    var spot = document.createElement('div');
-    spot.id = 'spot';
-    spot.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(spot);
+    var main = document.getElementById('main'), activePane, hovered = false;
     var sx = 0, sy = 0, pending = false;
+    var queuePaint = function () {
+      if (!pending) {pending = true; requestAnimationFrame(paint);}
+    };
     var paint = function () {
       pending = false;
-      document.documentElement.style.setProperty('--mx', sx + 'px');
-      document.documentElement.style.setProperty('--my', sy + 'px');
+      var front = hovered && document.elementFromPoint(sx, sy);
+      var host = front && front.closest('#main > section:not(.band)');
+      if (!main || !host || host.parentElement !== main) {
+        if (activePane) activePane.classList.remove('is-lit');
+        activePane = null; return;
+      }
+      var pane = host.querySelector(':scope > .ambient-pane');
+      if (!pane) {
+        pane = document.createElement('div'); pane.className = 'ambient-pane';
+        pane.setAttribute('aria-hidden','true');
+        host.classList.add('ambient-host'); host.prepend(pane);
+      }
+      if (activePane && activePane !== pane) activePane.classList.remove('is-lit');
+      activePane = pane;
+      var bounds = host.getBoundingClientRect();
+      pane.style.setProperty('--mx', (sx - bounds.left) + 'px');
+      pane.style.setProperty('--my', (sy - bounds.top) + 'px');
+      pane.classList.add('is-lit');
     };
     document.addEventListener('pointermove', function (e) {
-      sx = e.clientX; sy = e.clientY;
-      if (!document.body.classList.contains('is-spot')) { document.body.classList.add('is-spot'); paint(); return; }
-      if (!pending) { pending = true; requestAnimationFrame(paint); }
-    }, { passive: true });
+      if (e.pointerType === 'touch') return;
+      hovered = true; sx = e.clientX; sy = e.clientY; queuePaint();
+    }, {passive:true});
+    document.documentElement.addEventListener('pointerleave', function () {hovered = false; queuePaint();});
+    window.addEventListener('blur', function () {hovered = false; queuePaint();});
+    window.addEventListener('scroll', queuePaint, {passive:true});
   }
+
+  document.querySelectorAll('.motion-switch').forEach(function (button) {
+    button.addEventListener('click', function () {
+      try {
+        if (RM) localStorage.removeItem('nd-motion-paused');
+        else localStorage.setItem('nd-motion-paused','1');
+        location.reload();
+      } catch (e) { window.location.search = RM ? '' : '?motion=off'; }
+    });
+  });
 
   /* footer menu trigger reuses the header drawer */
   var ftMenu = document.getElementById('ftMenu');

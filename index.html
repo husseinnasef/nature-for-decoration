@@ -14,8 +14,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link id="ss" rel="stylesheet" href="styles.css?v=5">
-<script>(function(){var l=document.getElementById("ss");if(!l||!l.addEventListener)return;l.addEventListener("error",function(){if(l.dataset.r)return;l.dataset.r="1";l.href="styles.css?v=5&r="+Date.now();});})();</script>
+<script>if(new URLSearchParams(location.search).get('motion')==='off')document.documentElement.setAttribute('data-motion','off');try{if(localStorage.getItem('nd-motion-paused')==='1')document.documentElement.setAttribute('data-motion','off')}catch(e){}</script>
+<link id="ss" rel="stylesheet" href="styles.css?v=7">
+<script>(function(){var l=document.getElementById("ss");if(!l||!l.addEventListener)return;l.addEventListener("error",function(){if(l.dataset.r)return;l.dataset.r="1";l.href="styles.css?v=7&r="+Date.now();});})();</script>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
@@ -76,6 +77,7 @@
       <a href="#work" data-en="Our work">أعمالنا</a>
       <a href="#plants" data-en="Plants">النباتات</a>
       <a href="#mind" data-en="Why green">ليه أخضر</a>
+      <a href="#season" data-en="Care">العناية</a>
       <a href="#contact" data-en="Contact">تواصل</a>
     </nav>
     <div class="tools">
@@ -106,11 +108,15 @@
     <a href="#wood"><span>05</span><b data-en="Wooden supports">استندات خشب</b></a>
     <a href="#work"><span>06</span><b data-en="Our work">أعمالنا</b></a>
     <a href="#plants"><span>07</span><b data-en="Plant library">مكتبة النباتات</b></a>
-    <a href="#contact"><span>08</span><b data-en="Contact">تواصل</b></a>
+    <a href="#season"><span>08</span><b data-en="Care calendar">تقويم العناية</b></a>
+    <a href="#fix"><span>09</span><b data-en="Plant problems">نباتك بيقولك</b></a>
+    <a href="#faq"><span>10</span><b data-en="Questions">أسئلة شائعة</b></a>
+    <a href="#contact"><span>11</span><b data-en="Contact">تواصل</b></a>
   </nav>
   <div class="drawer__foot">
     <a class="drawer__tel" href="tel:+201148460438" dir="ltr">+20 11 48460438</a>
     <p data-en="Alexandria, Egypt">الإسكندرية، مصر</p>
+    <button class="motion-switch" type="button"><span class="motion-off" data-en="Pause animations">إيقاف الحركة</span><span class="motion-on" data-en="Play animations">تشغيل الحركة</span></button>
   </div>
 </div>
 
@@ -189,7 +195,7 @@
         <button class="idx__btn" aria-expanded="true" aria-controls="pane1">
           <span class="idx__n">01</span>
           <span class="idx__ic" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="34" height="32" rx="1"/><path d="M7 18h34M7 28h34M19 8v10M31 18v10M19 28v12" opacity=".35"/><path d="M24 15c-3.2-2.6-3.2-6.2 0-8 3.2 1.8 3.2 5.4 0 8Z" fill="currentColor" stroke="none"/><path d="M13 25c2.6-3.2 6.2-3.2 8 0-1.8 3.2-5.4 3.2-8 0Z" fill="currentColor" stroke="none" opacity=".75"/><path d="M27 35c3.2-2.6 6.8-2.6 9 0-2.2 3.2-5.8 3.2-9 0Z" fill="currentColor" stroke="none" opacity=".55"/></svg>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42h32" opacity=".4"/><path d="M24 42V24"/><path d="M24 28c-10 0-16-6-16-16 10 0 16 6 16 16Z" fill="currentColor" stroke="none" opacity=".85"/><path d="M24 36c10 0 16-6 16-16-10 0-16 6-16 16Z" fill="currentColor" stroke="none" opacity=".5"/><path d="M24 24c-5.6 0-9-3.4-9-9 5.6 0 9 3.4 9 9Z" fill="currentColor" stroke="none" opacity=".7"/></svg>
           </span>
           <span class="idx__h" data-en="Green wall">جرين وول</span>
           <span class="idx__x" aria-hidden="true"></span>
@@ -206,7 +212,7 @@
         <button class="idx__btn" aria-expanded="false" aria-controls="pane2">
           <span class="idx__n">02</span>
           <span class="idx__ic" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 41V24h32v17"/><path d="M5 24h38"/><path d="M13 24v17M21 24v17M29 24v17M37 24v17" opacity=".35"/><path d="M24 21c-2.2-4.4-5.4-5.4-8.4-4.4 1 4.4 4.2 6.4 8.4 4.4Z" fill="currentColor" stroke="none" opacity=".95"/><path d="M24 21c2.2-4.4 5.4-5.4 8.4-4.4-1 4.4-4.2 6.4-8.4 4.4Z" fill="currentColor" stroke="none" opacity=".55"/></svg>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20h36"/><path d="M10 20v20M24 20v20M38 20v20"/><path d="M6 40h36"/><path d="M14 20c0-4 2-7 4-9" opacity=".5"/><path d="M20 20c0-5 2-8 4-10"/><path d="M30 20c-4-1-6-4-6-8 4 0 6 3 6 8Z" fill="currentColor" stroke="none" opacity=".8"/><path d="M34 20c4-1 6-4 6-8-4 0-6 3-6 8Z" fill="currentColor" stroke="none" opacity=".5"/></svg>
           </span>
           <span class="idx__h" data-en="Balcony decoration">ديكور البلكونات</span>
           <span class="idx__x" aria-hidden="true"></span>
@@ -223,7 +229,7 @@
         <button class="idx__btn" aria-expanded="false" aria-controls="pane3">
           <span class="idx__n">03</span>
           <span class="idx__ic" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38h36"/><path d="M12 38V26M18 38V20M24 38V15M30 38V22M36 38V28" opacity=".85"/><path d="M12 26c-3-1-4-3.4-3-6 3 .4 4.2 2.6 3 6ZM18 20c-3-1-4-3.4-3-6 3 .4 4.2 2.6 3 6ZM24 15c-3-1-4-3.4-3-6 3 .4 4.2 2.6 3 6ZM30 22c3-1 4-3.4 3-6-3 .4-4.2 2.6-3 6ZM36 28c3-1 4-3.4 3-6-3 .4-4.2 2.6-3 6Z" fill="currentColor" stroke="none" opacity=".6"/></svg>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 42h36"/><path d="M9 42c0-8 1-13 3-17"/><path d="M13 42c0-11 2-17 5-22"/><path d="M20 42c0-13 1.5-19 4-26"/><path d="M26 42c0-11 1.5-17 4-23"/><path d="M33 42c0-9 2-15 5-19"/></svg>
           </span>
           <span class="idx__h" data-en="Artificial grass">نجيل صناعى</span>
           <span class="idx__x" aria-hidden="true"></span>
@@ -240,7 +246,7 @@
         <button class="idx__btn" aria-expanded="false" aria-controls="pane4">
           <span class="idx__n">04</span>
           <span class="idx__ic" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 40V8M39 40V8M9 14h30M9 26h30"/><path d="M9 8l30 32M39 8L9 40" opacity=".28"/><path d="M24 14h6l-1.4 7h-3.2L24 14Z"/><path d="M27 14V9"/><path d="M27 11c-2.4 0-3.8-1.4-3.8-3.8 2.4 0 3.8 1.4 3.8 3.8Z" fill="currentColor" stroke="none"/></svg>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 44V8M36 44V8M12 18h24M12 30h24"/><path d="M24 30c-7-1-11-5-11-12 7 0 11 4 11 12Z" fill="currentColor" stroke="none" opacity=".8"/><path d="M24 24c5 0 8-3 8-8-5 0-8 3-8 8Z" fill="currentColor" stroke="none" opacity=".45"/></svg>
           </span>
           <span class="idx__h" data-en="Wooden supports">استندات خشب</span>
           <span class="idx__x" aria-hidden="true"></span>
@@ -257,7 +263,7 @@
         <button class="idx__btn" aria-expanded="false" aria-controls="pane5">
           <span class="idx__n">05</span>
           <span class="idx__ic" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 41V20h30v21"/><path d="M6 20l3.5-9h29L42 20"/><path d="M6 20h36"/><path d="M19 41V29h10v12" opacity=".7"/><path d="M33 15c-1.6-2.6-4-3-6-2.4.8 2.6 3 3.8 6 2.4Z" fill="currentColor" stroke="none" opacity=".8"/></svg>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 42h12l-1.6-9H11.6L10 42Z"/><path d="M16 33V22"/><path d="M16 26c-5 0-8-3-8-8 5 0 8 3 8 8Z" fill="currentColor" stroke="none" opacity=".85"/><path d="M16 28c5 0 8-3 8-8-5 0-8 3-8 8Z" fill="currentColor" stroke="none" opacity=".5"/><path d="M28 42h10l-1.3-7h-7.4L28 42Z"/><path d="M33 35v-7"/><path d="M33 31c-3.4 0-5.5-2-5.5-5.5 3.4 0 5.5 2 5.5 5.5Z" fill="currentColor" stroke="none" opacity=".6"/></svg>
           </span>
           <span class="idx__h" data-en="Natural interiors">ديكور داخلي طبيعي</span>
           <span class="idx__x" aria-hidden="true"></span>
@@ -548,27 +554,27 @@
     </header>
     <div class="mind__grid bento">
       <article class="mind__c rv">
-        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 15.6 12 20 12 20Z"/></svg></span>
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5C4.5 11 10 5.5 19.5 5.5c0 8.5-5.5 14-15 14Z"/><path d="M8 16 17 7"/></svg></span>
         <h3 data-en="Calm comes faster">الهدوء بييجي أسرع</h3>
         <p data-en="Studies that measure stress find it drops when the eye lands on green and natural light. The body settles before you even name the reason.">الدراسات اللي بتقيس التوتر بتلاقيه بيقل لما العين تقع على أخضر وضوء طبيعي. الجسم بيهدى قبل ما انت نفسك تعرف السبب.</p>
       </article>
       <article class="mind__c rv" data-d="1">
-        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/></svg></span>
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-9 6-15 16-15 0 10-6 15-16 15Z"/><path d="M7.5 16.5 20 4"/><path d="M11.5 12.5 12.6 8M14.6 10.6 18.5 9.6"/></svg></span>
         <h3 data-en="Focus lasts longer">التركيز بيعيش أطول</h3>
         <p data-en="Screens and detail wear attention down. A natural view gives it back — which is why work done beside planting tends to get finished.">الشاشات والتفاصيل بتستهلك التركيز. المشهد الطبيعي بيرجّعه — عشان كده الشغل اللي جنبه زرع بيخلص أسرع.</p>
       </article>
       <article class="mind__c rv" data-d="2">
-        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9a3 3 0 1 0-3-3M3 12h13a3 3 0 1 1-3 3M3 16h7a2.6 2.6 0 1 1-2.6 2.6"/></svg></span>
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13c-5 0-8-3-8-8 5 0 8 3 8 8Z"/><path d="M12 17c5 0 8-3 8-8-5 0-8 3-8 8Z"/><path d="M3.5 4h4.5M2.5 7h3.5"/></svg></span>
         <h3 data-en="Better air">نَفَس أحسن</h3>
         <p data-en="Plants take in part of what hangs in the air and add a little moisture. It is a real effect, not a replacement for opening a window.">النبات بيسحب جزء من اللي معلّق في الهوا ويزوّد رطوبة بسيطة. تأثير حقيقي، بس مش بديل عن إنك تفتح شباك.</p>
       </article>
       <article class="mind__c rv" data-d="3">
-        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13Z"/></svg></span>
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 14c-4 0-6.5-2.5-6.5-6.5 4 0 6.5 2.5 6.5 6.5Z"/><path d="M12 12c4 0 6.5-2.5 6.5-6.5"/><path d="M18.5 5.5v-3M18.5 2.5l1.8 1.8M18.5 2.5l-1.8 1.8"/></svg></span>
         <h3 data-en="Work moves">الشغل بيمشي</h3>
         <p data-en="Offices with planting report better mood and attention, and the difference shows in how people work together, not only alone.">المكاتب اللي فيها زرع بتسجّل مزاج وتركيز أحسن، والفرق بيبان في الشغل الجماعي كمان مش لوحدك بس.</p>
       </article>
       <article class="mind__c rv" data-d="4">
-        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg></span>
+        <span class="mind__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10l-1.2-6H8.2L7 21Z"/><path d="M12 15V9"/><path d="M12 11c-3.4 0-5.5-2-5.5-5.5 3.4 0 5.5 2 5.5 5.5Z"/><path d="M12 12.5c3 0 4.8-1.8 4.8-4.8-3 0-4.8 1.8-4.8 4.8Z"/></svg></span>
         <h3 data-en="A place that feels like home">مكان تحس فيه بالبيت</h3>
         <p data-en="Feeling at home in a place is tied to what is alive in it. One plant in the corner changes a whole room, and it costs almost nothing.">الإحساس إنك في بيتك مرتبط باللي فيه حياة. نبات واحد في الركن بيغيّر إحساس أوضة كاملة، وتكلفته تقريبًا ولا حاجة.</p>
       </article>
@@ -576,8 +582,8 @@
     <ul class="counts">
       <li class="rv"><b class="count" data-to="5">5</b><span data-en="services">خدمات</span></li>
       <li class="rv" data-d="1"><b class="count" data-to="11">11</b><span data-en="projects in the gallery">مشروع في المعرض</span></li>
-      <li class="rv" data-d="2"><b class="count" data-to="16">16</b><span data-en="plants in the library">نبات في المكتبة</span></li>
-      <li class="rv" data-d="3"><b class="count" data-to="4">4</b><span data-en="plant families">فئات نبات</span></li>
+      <li class="rv" data-d="2"><b class="count" data-to="23">23</b><span data-en="plants in the library">نبات في المكتبة</span></li>
+      <li class="rv" data-d="3"><b class="count" data-to="4">4</b><span data-en="plant categories">فئات نبات</span></li>
     </ul>
   </div>
 </section>
@@ -662,12 +668,12 @@
       <h2 class="shead__t rv" data-en="Start with the <em>right</em> material">نبدأ من <em>الخامة</em> الصح</h2>
       <p class="shead__d rv" data-d="1" data-en="The wrong material tires a space no matter how good the design is. We choose what suits the light and the use, and still looks right a year later.">الخامة الغلط بتتعب المكان مهما كان التصميم حلو. بنختار اللي يليق بالإضاءة والاستخدام، ويفضل شكله حلو مع الوقت.</p>
       <ul class="chips">
-        <li class="chip rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 9h20M6 16h20M6 23h20"/><path d="M11 5v22M21 5v22" opacity=".35"/></svg><b data-en="Wood">خشب</b><span data-en="Warmth and an organic line">دفء ولمسة عضوية</span></li>
-        <li class="chip rv" data-d="1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="6" y="7" width="9" height="6" rx="1"/><rect x="17" y="7" width="9" height="6" rx="1"/><rect x="6" y="15" width="20" height="6" rx="1"/><rect x="11" y="23" width="9" height="4" rx="1"/></svg><b data-en="Stone and brick">حجر وطوب</b><span data-en="Natural texture for walls">قوام طبيعي للجدران</span></li>
-        <li class="chip rv" data-d="2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M5 24c6-2 10-8 11-16"/><path d="M16 8c4 1 7 4 8 9M9 20c4 0 7 2 9 5" opacity=".6"/><path d="M27 10c-4 1-6 4-6 8 4 0 6-3 6-8Z" fill="currentColor" stroke="none" opacity=".5"/></svg><b data-en="Palm and fibre">خوص وألياف</b><span data-en="Light and shade">خفّة وظل</span></li>
-        <li class="chip rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M16 26V13"/><path d="M16 17c-5 0-8-3-8-8 5 0 8 3 8 8Z" fill="currentColor" stroke="none" opacity=".7"/><path d="M16 21c5 0 8-3 8-8-5 0-8 3-8 8Z" fill="currentColor" stroke="none" opacity=".4"/><path d="M11 26h10"/></svg><b data-en="Living plants">نبات حي</b><span data-en="Something that grows">حياة بتتغير مع الوقت</span></li>
-        <li class="chip rv" data-d="1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="6" y="6" width="20" height="20" rx="1"/><path d="M11 20c2-4 5-6 9-6"/><path d="M20 10c-3 0-5 2-6 5 3 1 5-1 6-5Z" fill="currentColor" stroke="none" opacity=".6"/></svg><b data-en="Green walls">جرين وول</b><span data-en="Green on the wall itself">مساحة خضراء على الجدار</span></li>
-        <li class="chip rv" data-d="2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M16 6v5M16 21v5M6 16h5M21 16h5M9 9l3.5 3.5M23 23l-3.5-3.5M23 9l-3.5 3.5M9 23l3.5-3.5" opacity=".6"/><circle cx="16" cy="16" r="4"/></svg><b data-en="Warm light">إضاءة دافئة</b><span data-en="Makes the green read better">بتظهر الأخضر أحسن</span></li>
+        <li class="chip rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 9h20M6 16h20M6 23h20" opacity=".35"/><path d="M16 27V14"/><path d="M16 18c-4.4 0-7-2.6-7-7 4.4 0 7 2.6 7 7Z" fill="currentColor" stroke="none" opacity=".8"/><path d="M16 21c4.4 0 7-2.6 7-7-4.4 0-7 2.6-7 7Z" fill="currentColor" stroke="none" opacity=".45"/></svg><b data-en="Wood">خشب</b><span data-en="Warmth and an organic line">دفء ولمسة عضوية</span></li>
+        <li class="chip rv" data-d="1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M5 22h22"/><path d="M8 22c0-2.2 1.6-3.8 3.8-3.8S15.6 19.8 15.6 22"/><path d="M17 22c0-2.2 1.6-3.8 3.8-3.8S24.6 19.8 24.6 22"/><path d="M16 15c-4 0-6.4-2.4-6.4-6.4C13.6 8.6 16 11 16 15Z" fill="currentColor" stroke="none" opacity=".75"/></svg><b data-en="Stone and brick">حجر وطوب</b><span data-en="Natural texture for walls">قوام طبيعي للجدران</span></li>
+        <li class="chip rv" data-d="2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 26c6-2 11-7 13-14"/><path d="M19 12c4 1 7 4 8 8M12 21c4 0 7 2 9 5" opacity=".5"/><path d="M26 9c-4 1-6 4-6 8 4 0 6-3 6-8Z" fill="currentColor" stroke="none" opacity=".6"/><path d="M9 27c-2 1-3 2-3 3"/></svg><b data-en="Palm and fibre">خوص وألياف</b><span data-en="Light and shade">خفّة وظل</span></li>
+        <li class="chip rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M10 27h12l-1.4-8h-9.2L10 27Z"/><path d="M16 19v-8"/><path d="M16 14c-3.4 0-5.4-2-5.4-5.4 3.4 0 5.4 2 5.4 5.4Z" fill="currentColor" stroke="none" opacity=".8"/><path d="M16 16c3.4 0 5.4-2 5.4-5.4-3.4 0-5.4 2-5.4 5.4Z" fill="currentColor" stroke="none" opacity=".45"/></svg><b data-en="Living plants">نبات حي</b><span data-en="Something that grows">حياة بتتغير مع الوقت</span></li>
+        <li class="chip rv" data-d="1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 27V8h20v19" opacity=".4"/><path d="M16 27V17"/><path d="M16 20c-3.6 0-5.6-2-5.6-5.6 3.6 0 5.6 2 5.6 5.6Z" fill="currentColor" stroke="none" opacity=".85"/><path d="M16 24c3.6 0 5.6-2 5.6-5.6-3.6 0-5.6 2-5.6 5.6Z" fill="currentColor" stroke="none" opacity=".5"/></svg><b data-en="Green walls">جرين وول</b><span data-en="Green on the wall itself">مساحة خضراء على الجدار</span></li>
+        <li class="chip rv" data-d="2"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="16" cy="10" r="3.6"/><path d="M16 3v2M16 15v2M9 10H7M25 10h-2M11 5l-1.4-1.4M22 16.4 23.4 17.8M21 5l1.4-1.4M11 15l-1.4 1.4" opacity=".5"/><path d="M16 29c-4.4 0-7-2.6-7-7 4.4 0 7 2.6 7 7Z" fill="currentColor" stroke="none" opacity=".7"/></svg><b data-en="Warm light">إضاءة دافئة</b><span data-en="Makes the green read better">بتظهر الأخضر أحسن</span></li>
       </ul>
     </div>
     <figure class="mat__fig rv" data-d="1">
@@ -683,23 +689,98 @@
         <p class="eyebrow rv"><i></i><span data-en="Plant library">مكتبة النباتات</span></p>
         <h2 class="shead__t rv" data-en="Know your <em>plant</em> before you plant it">اعرف <em>نباتك</em> قبل ما تزرعه</h2>
       </div>
-      <p class="shead__d rv" data-d="1" data-en="Shape, name and the basics of care, simply. Medicinal and aromatic herbs, shade plants, summer and winter flowers, cacti and succulents — so you know what will live where you want to put it.">الشكل والاسم وأساسيات العناية، بشكل مبسّط. نباتات طبية وعطرية، نباتات ظل، نباتات صيفية وشتوية، وصبارات وعصاريات — عشان تعرف إيه اللي هيعيش في المكان اللي انت عايزه.</p>
+      <p class="shead__d rv" data-d="1" data-en="Shape, name and the basics of care, simply. Culinary and aromatic herbs, shade plants, summer and winter flowers, and succulents — so you know what will live where you want to put it.">الشكل والاسم وأساسيات العناية، بشكل مبسّط. نباتات للطبخ وعطرية، نباتات ظل، نباتات صيفية وشتوية، وعصاريات — عشان تعرف إيه اللي هيعيش في المكان اللي انت عايزه.</p>
     </header>
 
     <div class="pl-tabs rv" role="tablist" aria-label="أنواع النباتات">
       <button class="pl-tab is-on" role="tab" aria-selected="true" data-cat="all" data-en="All">الكل</button>
-      <button class="pl-tab" role="tab" aria-selected="false" data-cat="herb" data-en="Medicinal &amp; aromatic">طبية وعطرية</button>
+      <button class="pl-tab" role="tab" aria-selected="false" data-cat="herb" data-en="Culinary &amp; aromatic">للطبخ وعطرية</button>
       <button class="pl-tab" role="tab" aria-selected="false" data-cat="shade" data-en="Shade">نباتات ظل</button>
       <button class="pl-tab" role="tab" aria-selected="false" data-cat="season" data-en="Summer &amp; winter">صيفية وشتوية</button>
-      <button class="pl-tab" role="tab" aria-selected="false" data-cat="succ" data-en="Cacti &amp; succulents">صبارات وعصاريات</button>
+      <button class="pl-tab" role="tab" aria-selected="false" data-cat="succ" data-en="Succulents">عصاريات</button>
     </div>
 
     <div class="pl-grid" id="plGrid"></div>
 
-    <p class="pl-note rv" data-en="These are the basics. If your balcony gets sun all day or your room has almost no light, message us and we will tell you what actually survives there.">دي الأساسيات. لو البلكونة شمسها طول اليوم أو الأوضة ضوؤها شبه معدوم، كلّمنا ونقولك إيه اللي بيعيش فعلاً عندك.</p>
+    <p class="pl-note rv" data-en="Each card links to its care references from NC State Extension or the RHS. If your balcony gets sun all day or your room has almost no light, message us and we will tell you what actually survives there.">تحت كل نبات هتلاقي رابط مرجع العناية من NC State Extension أو الجمعية الملكية للبستنة RHS. ولو البلكونة شمسها طول اليوم أو الأوضة ضوؤها شبه معدوم، كلّمنا ونقولك إيه اللي بيعيش فعلاً عندك.</p>
   </div>
 </section>
 
+<section class="season" id="season">
+  <div class="wrap">
+    <header class="shead shead--row">
+      <div>
+        <p class="eyebrow rv"><i></i><span data-en="Care calendar">تقويم العناية</span></p>
+        <h2 class="shead__t rv" data-en="In Egypt the year runs on <em>four seasons</em>">السنة في مصر ماشية على <em>أربع مواسم</em></h2>
+      </div>
+      <p class="shead__d rv" data-d="1" data-en="Use the seasons as a reminder to check your pots. Adjust to the weather, your balcony and the plant.">خُد المواسم كتذكير تراجع الأصص. عدّل العناية حسب الجو، والبلكونة، ونوع النبات.</p>
+    </header>
+    <div class="sea__grid">
+      <article class="sea__c rv">
+        <span class="sea__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5C4.5 11 10 5.5 19.5 5.5c0 8.5-5.5 14-15 14Z"/><path d="M8 16 17 7"/></svg></span>
+        <h3 data-en="Spring">الربيع</h3>
+        <p class="sea__sub" data-en="The growing season">موسم النمو</p>
+        <ul><li data-en="Check for crowded roots; repot in spring if the plant needs more space.">بصّ على الجذور؛ لو مالية الأصيص ومزاحمة بعض، الربيع وقت مناسب تنقله.</li><li data-en="Use a pot only a little larger than the old one.">اختار أصيص أكبر شوية بس من القديم.</li><li data-en="Feed plants that are actively growing, following the product label.">سمّد النبات وهو في فترة النمو، واتبع التعليمات على العبوة.</li></ul>
+      </article>
+      <article class="sea__c rv" data-d="1">
+        <span class="sea__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5C4.5 11 10 5.5 19.5 5.5c0 8.5-5.5 14-15 14Z"/><path d="M8 16 17 7"/></svg></span>
+        <h3 data-en="Summer">الصيف</h3>
+        <p class="sea__sub" data-en="The hardest test">أصعب اختبار</p>
+        <ul><li data-en="Check container moisture more often in hot or windy weather.">راجع رطوبة تربة الأصص أكتر في الحر أو الهوا.</li><li data-en="Water when needed in the early morning or evening.">لو النبات محتاج مية، اسقي الصبح بدري أو آخر النهار.</li><li data-en="Empty water that collects in saucers.">فضّي المية اللي بتتجمّع في الأطباق تحت الأصص.</li></ul>
+      </article>
+      <article class="sea__c rv" data-d="2">
+        <span class="sea__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5C4.5 11 10 5.5 19.5 5.5c0 8.5-5.5 14-15 14Z"/><path d="M8 16 17 7"/></svg></span>
+        <h3 data-en="Autumn">الخريف</h3>
+        <p class="sea__sub" data-en="Planting season">موسم الزراعة</p>
+        <ul><li data-en="Check the soil before you water; cooler weather can slow drying.">بصّ على التربة قبل الري؛ لما الجو يبرد ممكن تنشف أبطأ.</li><li data-en="Look for pests before moving any outdoor pot inside.">فتّش على الحشرات قبل ما تدخل أصيص من برّه للبيت.</li><li data-en="Give each plant the amount of light its card recommends.">وفّر لكل نبات الإضاءة المناسبة ليه حسب الكارت بتاعه.</li></ul>
+      </article>
+      <article class="sea__c rv" data-d="3">
+        <span class="sea__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5C4.5 11 10 5.5 19.5 5.5c0 8.5-5.5 14-15 14Z"/><path d="M8 16 17 7"/></svg></span>
+        <h3 data-en="Winter">الشتا</h3>
+        <p class="sea__sub" data-en="Less water, more light">مية أقل وضوء أكتر</p>
+        <ul><li data-en="Check moisture rather than cutting watering by a fixed amount.">اعتمد على رطوبة التربة بدل ما تقلّل الري بنسبة ثابتة.</li><li data-en="Keep tender houseplants away from cold draughts.">بعّد نباتات البيت الحساسة عن تيارات الهوا الباردة.</li><li data-en="Give houseplants more light if they are in a dim spot.">لو ضوء المكان ضعيف، انقل نبات البيت لمكان أنور يناسبه.</li></ul>
+      </article>
+    </div><p class="care__refs" ><span data-en="Further reading:">مراجع للتفاصيل:</span> <a href="https://www.rhs.org.uk/container-gardening/how-to-water-containers" target="_blank" rel="noopener noreferrer" data-en="RHS: watering containers">RHS: ريّ الأصص</a> · <a href="https://www.rhs.org.uk/container-gardening/how-to-repot-a-plant" target="_blank" rel="noopener noreferrer" data-en="RHS: repotting">RHS: تغيير الأصيص</a> · <a href="https://www.rhs.org.uk/plants/types/houseplants/growing-guide" target="_blank" rel="noopener noreferrer" data-en="RHS: houseplants">RHS: نباتات البيت</a></p>
+  </div>
+</section>
+<section class="fix" id="fix">
+  <div class="wrap">
+    <header class="shead shead--row">
+      <div>
+        <p class="eyebrow rv"><i></i><span data-en="Diagnose it">اقرأ النبات</span></p>
+        <h2 class="shead__t rv" data-en="Your plant is <em>telling</em> you something">نباتك <em>بيقولك</em> حاجة</h2>
+      </div>
+      <p class="shead__d rv" data-d="1" data-en="Six signs and what they usually mean. Fix the cause, not the leaf — cutting off the yellow leaf does not solve the watering.">ست علامات ومعناها الغالب. عالج السبب مش الورقة — قص الورقة الصفرا مش بيحل مشكلة الري.</p>
+    </header>
+    <div class="fix__grid">
+      <article class="fix__c rv"><span class="fix__n">01</span><h3 data-en="Leaves turning yellow">الأوراق بتبقى صفرا</h3><p data-en="Yellow leaves can come from wet roots, salts or pests. Check the soil and look under the leaves before changing how you water.">الاصفرار ممكن يكون من تربة مبلولة، أملاح أو حشرات. افحص التربة وتحت الورق قبل ما تغيّر الري.</p></article>
+      <article class="fix__c rv" data-d="1"><span class="fix__n">02</span><h3 data-en="Brown, dry tips">أطراف بنّية وناشفة</h3><p data-en="Check for dry soil, excess fertiliser or salt buildup. The right fix depends on the cause.">راجع جفاف التربة أو السماد الزيادة أو تراكم الأملاح. الحل حسب السبب.</p></article>
+      <article class="fix__c rv" data-d="2"><span class="fix__n">03</span><h3 data-en="Leaves dropping suddenly">الأوراق بتقع فجأة</h3><p data-en="Check for abrupt changes in light or temperature, and check soil moisture before watering.">شوف لو الضوء أو الحرارة اتغيروا فجأة، وافحص رطوبة التربة قبل الري.</p></article>
+      <article class="fix__c rv"><span class="fix__n">04</span><h3 data-en="Long, thin, stretched growth">نمو طويل ورفيع</h3><p data-en="Low light can cause spindly growth. Try a brighter place that suits the plant.">الضوء القليل ممكن يخلي النمو طويل ورفيع. جرّب مكان أنور يناسب نوع النبات.</p></article>
+      <article class="fix__c rv" data-d="1"><span class="fix__n">05</span><h3 data-en="Small insects or fine webbing">حشرات صغيرة أو خيوط</h3><p data-en="Fine webbing can mean spider mites. Isolate the pot and inspect both sides of its leaves and nearby plants.">الخيوط الرفيعة ممكن تكون من العنكبوت الأحمر. اعزل الأصيص وافحص الناحيتين من الورقة والنباتات اللي حواليه.</p></article>
+      <article class="fix__c rv" data-d="2"><span class="fix__n">06</span><h3 data-en="Mould or a smell in the soil">عفن أو ريحة في التربة</h3><p data-en="Check drainage and inspect the roots. Dark, soft roots may indicate rot.">راجع التصريف وافحص الجذور. لو لونها غامق وطريّة، ممكن يكون فيه تعفّن.</p></article>
+    </div><p class="care__refs" ><span data-en="Further reading:">مراجع للتفاصيل:</span> <a href="https://extension.umd.edu/resource/diagnose-indoor-plant-problems" target="_blank" rel="noopener noreferrer" data-en="University of Maryland Extension: indoor plant problems">جامعة ميريلاند: مشاكل نباتات البيت</a></p>
+  </div>
+</section>
+<section class="faq" id="faq">
+  <div class="wrap">
+    <header class="shead shead--row">
+      <div>
+        <p class="eyebrow rv"><i></i><span data-en="Questions">أسئلة</span></p>
+        <h2 class="shead__t rv" data-en="Asked <em>before</em> starting">أسئلة بتتكرر <em>قبل</em> البداية</h2>
+      </div>
+      <p class="shead__d rv" data-d="1" data-en="Short answers, no promises we cannot keep. If your question is not here, WhatsApp us and we will answer it.">إجابات قصيرة، من غير وعود مش هنقدر عليها. لو سؤالك مش هنا، ابعته على واتساب ونرد عليه.</p>
+    </header>
+    <div class="faq__list">
+      <details class="faq__i rv"><summary><span data-en="Do you work outside Alexandria?">بتشتغلوا في محافظات غير إسكندرية؟</span><span class="faq__x" aria-hidden="true"></span></summary><p data-en="We work in Alexandria and other governorates. Message us on WhatsApp with your governorate and what the place needs, and we will tell you what is possible.">أيوه، بنشتغل في الإسكندرية ومحافظات تانية. كلّمنا على واتساب وقولنا محافظتك والمكان محتاج إيه، ونقولك المتاح.</p></details>
+      <details class="faq__i rv" data-d="1"><summary><span data-en="Does a living wall need maintenance?">الجرين وول محتاج صيانة؟</span><span class="faq__x" aria-hidden="true"></span></summary><p data-en="Any living wall needs follow-up: watering, trimming and checking the irrigation. We explain what the wall you choose will need before we start, so there are no surprises.">أي حيطة خضرا محتاجة متابعة: ري وتقليم ومراجعة للري. بنشرح الحيطة اللي تختارها محتاجة إيه قبل ما نبدأ، عشان مفيش مفاجآت.</p></details>
+      <details class="faq__i rv" data-d="2"><summary><span data-en="Does artificial grass heat up in summer?">النجيل الصناعي بيسخن في الصيف؟</span><span class="faq__x" aria-hidden="true"></span></summary><p data-en="Artificial grass takes heat like any outdoor surface. The type and base you choose change how much, and we will tell you the difference for your space rather than promise it stays cool.">النجيل الصناعي بياخد حرارة زي أي سطح برّه. النوع والأرضية اللي تختارها بتفرق، وبنقولك الفرق في مكانك بدل ما نوعدك إنه هيفضل بارد.</p></details>
+      <details class="faq__i rv"><summary><span data-en="What works in a rented flat or a small space?">إيه اللي ينفع في شقة إيجار أو مساحة صغيرة؟</span><span class="faq__x" aria-hidden="true"></span></summary><p data-en="Freestanding pots and planters are a starting point. Check your lease or ask the owner before fixing anything to the wall.">الأصص والأحواض المتنقلة بداية كويسة. راجع عقد الإيجار أو اسأل صاحب المكان قبل تثبيت أي حاجة على الحيطة.</p></details>
+      <details class="faq__i rv" data-d="1"><summary><span data-en="How do living and artificial plants differ?">إيه الفرق بين الزرع الطبيعي والصناعي؟</span><span class="faq__x" aria-hidden="true"></span></summary><p data-en="Natural planting needs light, water and follow-up and it grows and changes. Artificial planting needs cleaning but no watering or light, but it does not grow. The place and its light decide which is the better choice.">الزرع الطبيعي محتاج ضوء وري ومتابعة، وبينمو وبيتغير. الصناعي محتاج تنظيف، بس مش محتاج ري ولا ضوء، بس مش بينمو. المكان وضوءه هما اللي بيحددوا الأنسب.</p></details>
+      <details class="faq__i rv" data-d="2"><summary><span data-en="How do I get started?">إزاي نبدأ؟</span><span class="faq__x" aria-hidden="true"></span></summary><p data-en="Message us on WhatsApp with the place, a photo if you have one, and what you want from it. We arrange a visit and take it from there.">كلّمنا على واتساب بمكانك، وصورة لو موجودة، وانت عايز إيه منه. بنحدد معاينة ونكمل من هناك.</p></details>
+    </div>
+  </div>
+</section>
 <section class="vids" id="videos">
   <div class="wrap">
     <header class="shead shead--row">
@@ -808,6 +889,7 @@
       <a href="#work" data-en="Our work">أعمالنا</a>
       <a href="#plants" data-en="Plant library">النباتات</a>
       <a href="#mind" data-en="Why green">ليه أخضر</a>
+      <a href="#season" data-en="Care">العناية</a>
       <a href="#books" data-en="Books">كتب</a>
       <a href="#where" data-en="Where we work">نطاق الشغل</a>
       <a href="#videos" data-en="Videos">فيديوهات</a>
@@ -826,17 +908,16 @@
   <div class="wrap ft__b">
     <p>© <span id="yr">2026</span> <span data-en="Nature for Natural Decoration — all rights reserved.">نيتشر للديكور الطبيعي — جميع الحقوق محفوظة.</span></p>
     <p data-en="Alexandria, Egypt">الإسكندرية، مصر</p>
+    <button class="motion-switch" type="button"><span class="motion-off" data-en="Pause animations">إيقاف الحركة</span><span class="motion-on" data-en="Play animations">تشغيل الحركة</span></button>
   </div>
   <details class="ft__cr">
     <summary><span data-en="Photo credits">مصادر صور النباتات</span></summary>
     <ul>
       <li><a href="https://commons.wikimedia.org/wiki/File:Aloe_vera_flower_inset.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled" target="_blank" rel="noopener nofollow">Aloe vera</a> — Wikimedia Commons — Wikimedia Commons</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg" target="_blank" rel="noopener nofollow">Basil</a> — Photo by David J. Stang — CC BY-SA 4.0</li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Various_Cactaceae.jpg" target="_blank" rel="noopener nofollow">Cactus</a> — G. Mütrel, Leipzig ; Berlin ; Wien : F.A. Brockhaus — Public domain</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Dracaena_reflexa.JPG" target="_blank" rel="noopener nofollow">Dracaena</a> — No machine-readable author provided. B.navez assumed (based  — CC BY-SA 3.0</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Echeveria_lilacina_habit.jpg" target="_blank" rel="noopener nofollow">Echeveria</a> — Willow Coville — CC BY-SA 4.0</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Pelargonium_cucullatum_Contour_Path_Rhodes_Mem.JPG" target="_blank" rel="noopener nofollow">Geranium</a> — Andrew massyn — CC BY-SA 3.0</li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Single_lavender_flower02.jpg" target="_blank" rel="noopener nofollow">Lavender</a> — User:Fir0002 — GFDL 1.2</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Tagetes_erecta_chendumalli_chedi.jpg" target="_blank" rel="noopener nofollow">Marigold</a> — Ezhuttukari — CC BY-SA 3.0</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Mentha_spicata-IMG_6186.jpg" target="_blank" rel="noopener nofollow">Mint</a> — C T Johansson — CC BY-SA 3.0</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:PansyScan_(cropped).jpg" target="_blank" rel="noopener nofollow">Pansy</a> — Osnat Ravid Amir — CC BY-SA 4.0</li>
@@ -846,6 +927,15 @@
       <li><a href="https://commons.wikimedia.org/wiki/File:Sedum_acre_single_-_Niitv%C3%A4lja.jpg" target="_blank" rel="noopener nofollow">Sedum</a> — Ivar Leidus — CC BY-SA 4.0</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Snake_Plant_(Sansevieria_trifasciata_%27Laurentii%27).jpg" target="_blank" rel="noopener nofollow">Snake plant</a> — Mokkie — CC BY-SA 3.0</li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Zamioculcas_zamiifolia_1.jpg" target="_blank" rel="noopener nofollow">ZZ plant</a> — User:WeFt — CC BY-SA 3.0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Crassula_ovata_700.jpg" target="_blank" rel="noopener noreferrer">Jade plant</a> · author is sannse. · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Spathiphyllum_wallisii,_Peace_Lily,_Botanical_Garden_of_the_KIT_06.jpg" target="_blank" rel="noopener noreferrer">Peace lily</a> · Killarnee · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Chlorophytum_comosum_Variegatum_1zz.jpg" target="_blank" rel="noopener noreferrer">Spider plant</a> · Photo by David J. Stang · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Dypsis_lutescens_(190109-1051).jpg" target="_blank" rel="noopener noreferrer">Areca palm</a> · Wee Hong · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ficus_elastica_leaves_02.JPG" target="_blank" rel="noopener noreferrer">Rubber plant</a> · B.navez · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Bugenwilla.D%C5%82ugo_kwitnaca_roslina.jpg" target="_blank" rel="noopener noreferrer">Bougainvillea</a> · Zbigniew Niepokój · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Arabian_jasmin,_Tunisia_2010.jpg" target="_blank" rel="noopener noreferrer">Arabian jasmine</a> · Habib M&#x27;henni · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:PortulacaGrandiflora.jpg" target="_blank" rel="noopener noreferrer">Portulaca</a> · Anshik Kumar Tiwari · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Lawenda._Lawenda_w%C4%85skolistna._Lawenda_lekarska._(Lavandula_angustifolia)_04.jpg" target="_blank" rel="noopener noreferrer">Lavender</a> · Niepokój Zbigniew · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <span data-en="Cropped and resized">قص وتغيير المقاس</span></li>
     </ul>
     <p data-en="Plant photographs from Wikimedia Commons, under the licence shown beside each one.">صور النباتات من ويكيميديا كومنز، بالتراخيص المكتوبة جانب كل صورة.</p>
   </details>
@@ -872,6 +962,6 @@
   <p class="lb__count" id="lbCount" dir="ltr"></p>
 </div>
 
-<script src="script.js?v=5" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="script.js?v=7" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
